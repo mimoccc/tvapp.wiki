@@ -3,4 +3,4 @@
 # safeUse
 
 [androidJvm]\
-inline fun &lt;[T](safe-use.md) : [Closeable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/Closeable.html)?, [R](safe-use.md)&gt; [T](safe-use.md).[safeUse](safe-use.md)(block: ([T](safe-use.md)) -&gt; [R](safe-use.md)): [R](safe-use.md)?
+inline fun &lt;[T](safe-use.md) : [Closeable](https://developer.android.com/reference/kotlin/java/io/Closeable.html)?, [R](safe-use.md)&gt; [T](safe-use.md).[safeUse](safe-use.md)(block: ([T](safe-use.md)) -&gt; [R](safe-use.md)): [R](safe-use.md)?

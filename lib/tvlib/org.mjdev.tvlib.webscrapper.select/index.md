@@ -12,7 +12,7 @@
 | [Doc](-doc/index.md) | [androidJvm]<br>open class [Doc](-doc/index.md)(val document: Document, var relaxed: [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) = false) : [DomTreeElement](-dom-tree-element/index.md) |
 | [DocElement](-doc-element/index.md) | [androidJvm]<br>class [DocElement](-doc-element/index.md) : [DomTreeElement](-dom-tree-element/index.md) |
 | [DomTreeElement](-dom-tree-element/index.md) | [androidJvm]<br>abstract class [DomTreeElement](-dom-tree-element/index.md) : [CssSelectable](-css-selectable/index.md) |
-| [ElementNotFoundException](-element-not-found-exception/index.md) | [androidJvm]<br>open class [ElementNotFoundException](-element-not-found-exception/index.md)(selector: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html), tag: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;) : [Exception](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Exception.html) |
+| [ElementNotFoundException](-element-not-found-exception/index.md) | [androidJvm]<br>open class [ElementNotFoundException](-element-not-found-exception/index.md)(selector: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html), tag: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;) : [Exception](https://developer.android.com/reference/kotlin/java/lang/Exception.html) |
 
 ## Functions
 

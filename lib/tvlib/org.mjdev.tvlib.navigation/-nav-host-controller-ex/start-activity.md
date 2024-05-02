@@ -3,4 +3,4 @@
 # startActivity
 
 [androidJvm]\
-inline fun &lt;[T](start-activity.md) : [Activity](https://developer.android.com/reference/kotlin/android/app/Activity.html)&gt; [startActivity](start-activity.md)(vararg params: [Pair](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-pair/index.html)&lt;[String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html), [Serializable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/Serializable.html)?&gt;)
+inline fun &lt;[T](start-activity.md) : [Activity](https://developer.android.com/reference/kotlin/android/app/Activity.html)&gt; [startActivity](start-activity.md)(vararg params: [Pair](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-pair/index.html)&lt;[String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html), [Serializable](https://developer.android.com/reference/kotlin/java/io/Serializable.html)?&gt;)

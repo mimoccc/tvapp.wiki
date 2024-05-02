@@ -3,4 +3,4 @@
 # file
 
 [androidJvm]\
-val [file](file.md): [File](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/File.html)
+val [file](file.md): [File](https://developer.android.com/reference/kotlin/java/io/File.html)

@@ -3,10 +3,10 @@
 # AdBlock
 
 [androidJvm]\
-constructor(file: [File](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/File.html))
+constructor(file: [File](https://developer.android.com/reference/kotlin/java/io/File.html))
 
 constructor(context: [Context](https://developer.android.com/reference/kotlin/android/content/Context.html), fileName: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html))
 
 constructor(context: [Context](https://developer.android.com/reference/kotlin/android/content/Context.html))
 
-constructor(inputStream: [InputStream](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html), blockMimeTypes: [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) = false)
+constructor(inputStream: [InputStream](https://developer.android.com/reference/kotlin/java/io/InputStream.html), blockMimeTypes: [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) = false)

@@ -3,13 +3,13 @@
 # ErrorInterceptor
 
 [androidJvm]\
-class [ErrorInterceptor](index.md)(val fromJson: (body: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html), cls: [Class](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html)&lt;[ErrorInterceptor.BaseResponse](-base-response/index.md)&gt;) -&gt; [ErrorInterceptor.BaseResponse](-base-response/index.md)?) : Interceptor
+class [ErrorInterceptor](index.md)(val fromJson: (body: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html), cls: [Class](https://developer.android.com/reference/kotlin/java/lang/Class.html)&lt;[ErrorInterceptor.BaseResponse](-base-response/index.md)&gt;) -&gt; [ErrorInterceptor.BaseResponse](-base-response/index.md)?) : Interceptor
 
 ## Constructors
 
 | | |
 |---|---|
-| [ErrorInterceptor](-error-interceptor.md) | [androidJvm]<br>constructor(fromJson: (body: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html), cls: [Class](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html)&lt;[ErrorInterceptor.BaseResponse](-base-response/index.md)&gt;) -&gt; [ErrorInterceptor.BaseResponse](-base-response/index.md)?) |
+| [ErrorInterceptor](-error-interceptor.md) | [androidJvm]<br>constructor(fromJson: (body: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html), cls: [Class](https://developer.android.com/reference/kotlin/java/lang/Class.html)&lt;[ErrorInterceptor.BaseResponse](-base-response/index.md)&gt;) -&gt; [ErrorInterceptor.BaseResponse](-base-response/index.md)?) |
 
 ## Types
 
@@ -30,4 +30,4 @@ class [ErrorInterceptor](index.md)(val fromJson: (body: [String](https://kotlinl
 
 | Name | Summary |
 |---|---|
-| [fromJson](from-json.md) | [androidJvm]<br>val [fromJson](from-json.md): (body: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html), cls: [Class](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html)&lt;[ErrorInterceptor.BaseResponse](-base-response/index.md)&gt;) -&gt; [ErrorInterceptor.BaseResponse](-base-response/index.md)? |
+| [fromJson](from-json.md) | [androidJvm]<br>val [fromJson](from-json.md): (body: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html), cls: [Class](https://developer.android.com/reference/kotlin/java/lang/Class.html)&lt;[ErrorInterceptor.BaseResponse](-base-response/index.md)&gt;) -&gt; [ErrorInterceptor.BaseResponse](-base-response/index.md)? |

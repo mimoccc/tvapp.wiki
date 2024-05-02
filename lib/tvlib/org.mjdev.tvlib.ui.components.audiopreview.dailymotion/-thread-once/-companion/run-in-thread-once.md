@@ -6,7 +6,7 @@
 
 @[AnyThread](https://developer.android.com/reference/kotlin/androidx/annotation/AnyThread.html)
 
-fun [runInThreadOnce](run-in-thread-once.md)(r: [Runnable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Runnable.html)): [ThreadOnce](../index.md)
+fun [runInThreadOnce](run-in-thread-once.md)(r: [Runnable](https://developer.android.com/reference/kotlin/java/lang/Runnable.html)): [ThreadOnce](../index.md)
 
 @[AnyThread](https://developer.android.com/reference/kotlin/androidx/annotation/AnyThread.html)
 

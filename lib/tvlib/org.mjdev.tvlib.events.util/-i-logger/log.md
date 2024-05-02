@@ -3,6 +3,6 @@
 # log
 
 [androidJvm]\
-abstract fun [log](log.md)(level: [Level](https://docs.oracle.com/en/java/javase/17/docs/api/java.logging/java/util/logging/Level.html), msg: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html))
+abstract fun [log](log.md)(level: [Level](https://developer.android.com/reference/kotlin/java/util/logging/Level.html), msg: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html))
 
-abstract fun [log](log.md)(level: [Level](https://docs.oracle.com/en/java/javase/17/docs/api/java.logging/java/util/logging/Level.html), msg: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html), th: [Throwable](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-throwable/index.html))
+abstract fun [log](log.md)(level: [Level](https://developer.android.com/reference/kotlin/java/util/logging/Level.html), msg: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html), th: [Throwable](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-throwable/index.html))

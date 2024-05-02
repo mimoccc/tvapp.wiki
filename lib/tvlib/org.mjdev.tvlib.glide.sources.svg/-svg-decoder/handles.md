@@ -3,7 +3,7 @@
 # handles
 
 [androidJvm]\
-open override fun [handles](handles.md)(source: [InputStream](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html), options: Options): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html)
+open override fun [handles](handles.md)(source: [InputStream](https://developer.android.com/reference/kotlin/java/io/InputStream.html), options: Options): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html)
 
 Handles indicator, see glide lib documentation
 

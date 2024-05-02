@@ -3,4 +3,4 @@
 # getApplicationScopeViewModel
 
 [androidJvm]\
-fun &lt;[T](get-application-scope-view-model.md) : [ViewModel](https://developer.android.com/reference/kotlin/androidx/lifecycle/ViewModel.html)&gt; [getApplicationScopeViewModel](get-application-scope-view-model.md)(modelClass: [Class](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html)&lt;[T](get-application-scope-view-model.md)&gt;): [T](get-application-scope-view-model.md)
+fun &lt;[T](get-application-scope-view-model.md) : [ViewModel](https://developer.android.com/reference/kotlin/androidx/lifecycle/ViewModel.html)&gt; [getApplicationScopeViewModel](get-application-scope-view-model.md)(modelClass: [Class](https://developer.android.com/reference/kotlin/java/lang/Class.html)&lt;[T](get-application-scope-view-model.md)&gt;): [T](get-application-scope-view-model.md)

@@ -1,5 +1,5 @@
-## Release notes 1.0.0 - May 2, 2024, 8:16:31 PM
+## Release notes 1.0.0 - May 2, 2024, 9:03:36 PM
 
 * 02.05.2024
 
-* [milan jurkulák] : build script update 
+* [milan jurkulák] : documentation update 

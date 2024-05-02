@@ -3,7 +3,7 @@
 # OkHttpUrlLoaderEx
 
 [androidJvm]\
-class [OkHttpUrlLoaderEx](index.md)(factory: [OkHttpUrlLoaderEx.Factory](-factory/index.md)) : ModelLoader&lt;GlideUrl, [InputStream](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html)&gt; , [SharedPreferences.OnSharedPreferenceChangeListener](https://developer.android.com/reference/kotlin/android/content/SharedPreferences.OnSharedPreferenceChangeListener.html)
+class [OkHttpUrlLoaderEx](index.md)(factory: [OkHttpUrlLoaderEx.Factory](-factory/index.md)) : ModelLoader&lt;GlideUrl, [InputStream](https://developer.android.com/reference/kotlin/java/io/InputStream.html)&gt; , [SharedPreferences.OnSharedPreferenceChangeListener](https://developer.android.com/reference/kotlin/android/content/SharedPreferences.OnSharedPreferenceChangeListener.html)
 
 ## Constructors
 
@@ -15,13 +15,13 @@ class [OkHttpUrlLoaderEx](index.md)(factory: [OkHttpUrlLoaderEx.Factory](-factor
 
 | Name | Summary |
 |---|---|
-| [Factory](-factory/index.md) | [androidJvm]<br>class [Factory](-factory/index.md)(val context: [Context](https://developer.android.com/reference/kotlin/android/content/Context.html)) : ModelLoaderFactory&lt;GlideUrl, [InputStream](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html)&gt; <br>Custom factory |
+| [Factory](-factory/index.md) | [androidJvm]<br>class [Factory](-factory/index.md)(val context: [Context](https://developer.android.com/reference/kotlin/android/content/Context.html)) : ModelLoaderFactory&lt;GlideUrl, [InputStream](https://developer.android.com/reference/kotlin/java/io/InputStream.html)&gt; <br>Custom factory |
 
 ## Functions
 
 | Name | Summary |
 |---|---|
-| [buildLoadData](build-load-data.md) | [androidJvm]<br>open override fun [buildLoadData](build-load-data.md)(model: GlideUrl, width: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html), height: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html), options: Options): ModelLoader.LoadData&lt;[InputStream](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html)?&gt;<br>Prepare loading |
+| [buildLoadData](build-load-data.md) | [androidJvm]<br>open override fun [buildLoadData](build-load-data.md)(model: GlideUrl, width: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html), height: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html), options: Options): ModelLoader.LoadData&lt;[InputStream](https://developer.android.com/reference/kotlin/java/io/InputStream.html)?&gt;<br>Prepare loading |
 | [equals](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#585090901%2FFunctions%2F-1596939238) | [androidJvm]<br>open operator fun [equals](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#585090901%2FFunctions%2F-1596939238)(other: [Any](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-any/index.html)?): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
 | [handles](handles.md) | [androidJvm]<br>open override fun [handles](handles.md)(url: GlideUrl): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html)<br>Checker function, see glide library details |
 | [hashCode](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1794629105%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [hashCode](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1794629105%2FFunctions%2F-1596939238)(): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) |

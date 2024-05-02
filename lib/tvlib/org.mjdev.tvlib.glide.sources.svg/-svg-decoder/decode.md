@@ -3,7 +3,7 @@
 # decode
 
 [androidJvm]\
-open override fun [decode](decode.md)(source: [InputStream](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html), width: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html), height: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html), options: Options): Resource&lt;SVG&gt;
+open override fun [decode](decode.md)(source: [InputStream](https://developer.android.com/reference/kotlin/java/io/InputStream.html), width: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html), height: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html), options: Options): Resource&lt;SVG&gt;
 
 Decode svg to bitmap
 
@@ -26,4 +26,4 @@ androidJvm
 
 | |
 |---|
-| [IOException](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/IOException.html) |
+| [IOException](https://developer.android.com/reference/kotlin/java/io/IOException.html) |
