@@ -13,6 +13,14 @@ class [CarouselState](index.md)(initialActiveItemIndex: [Int](https://kotlinlang
 |---|---|
 | [CarouselState](-carousel-state.md) | [androidJvm]<br>constructor(initialActiveItemIndex: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) = 0) |
 
+## Properties
+
+| Name | Summary |
+|---|---|
+| [activeItemIndex](active-item-index.md) | [androidJvm]<br>var [activeItemIndex](active-item-index.md): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) |
+| [activePauseHandlesCount](active-pause-handles-count.md) | [androidJvm]<br>var [activePauseHandlesCount](active-pause-handles-count.md): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) |
+| [isMovingBackward](is-moving-backward.md) | [androidJvm]<br>var [isMovingBackward](is-moving-backward.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
+
 ## Functions
 
 | Name | Summary |
@@ -25,11 +33,3 @@ class [CarouselState](index.md)(initialActiveItemIndex: [Int](https://kotlinlang
 | [moveToPreviousItem](move-to-previous-item.md) | [androidJvm]<br>fun [moveToPreviousItem](move-to-previous-item.md)(itemCount: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html)) |
 | [pauseAutoScroll](pause-auto-scroll.md) | [androidJvm]<br>fun [pauseAutoScroll](pause-auto-scroll.md)(itemIndex: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html)): [CarouselDefaults.ScrollPauseHandle](../-carousel-defaults/-scroll-pause-handle/index.md) |
 | [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238)(): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-
-## Properties
-
-| Name | Summary |
-|---|---|
-| [activeItemIndex](active-item-index.md) | [androidJvm]<br>var [activeItemIndex](active-item-index.md): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) |
-| [activePauseHandlesCount](active-pause-handles-count.md) | [androidJvm]<br>var [activePauseHandlesCount](active-pause-handles-count.md): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) |
-| [isMovingBackward](is-moving-backward.md) | [androidJvm]<br>var [isMovingBackward](is-moving-backward.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |

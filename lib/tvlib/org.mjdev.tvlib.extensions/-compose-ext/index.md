@@ -11,6 +11,15 @@ object [ComposeExt](index.md)
 |---|---|
 | [ImagePickerHelper](-image-picker-helper/index.md) | [androidJvm]<br>class [ImagePickerHelper](-image-picker-helper/index.md)(context: [Context](https://developer.android.com/reference/kotlin/android/content/Context.html), launcher: [ManagedActivityResultLauncher](https://developer.android.com/reference/kotlin/androidx/activity/compose/ManagedActivityResultLauncher.html)&lt;[String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html), [Uri](https://developer.android.com/reference/kotlin/android/net/Uri.html)?&gt;, storagePermission: MultiplePermissionsState) |
 
+## Properties
+
+| Name | Summary |
+|---|---|
+| [isClosed](is-closed.md) | [androidJvm]<br>val [DrawerState](https://developer.android.com/reference/kotlin/androidx/tv/material3/DrawerState.html).[isClosed](is-closed.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
+| [isFocused](is-focused.md) | [androidJvm]<br>val [MutableState](https://developer.android.com/reference/kotlin/androidx/compose/runtime/MutableState.html)&lt;[FocusState](https://developer.android.com/reference/kotlin/androidx/compose/ui/focus/FocusState.html)&gt;.[isFocused](is-focused.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html)<br>val [FocusState](https://developer.android.com/reference/kotlin/androidx/compose/ui/focus/FocusState.html).[isFocused](is-focused.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
+| [isNotFocused](is-not-focused.md) | [androidJvm]<br>val [MutableState](https://developer.android.com/reference/kotlin/androidx/compose/runtime/MutableState.html)&lt;[FocusState](https://developer.android.com/reference/kotlin/androidx/compose/ui/focus/FocusState.html)&gt;.[isNotFocused](is-not-focused.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html)<br>val [FocusState](https://developer.android.com/reference/kotlin/androidx/compose/ui/focus/FocusState.html).[isNotFocused](is-not-focused.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
+| [isOpen](is-open.md) | [androidJvm]<br>val [DrawerState](https://developer.android.com/reference/kotlin/androidx/tv/material3/DrawerState.html).[isOpen](is-open.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
+
 ## Functions
 
 | Name | Summary |
@@ -45,12 +54,3 @@ object [ComposeExt](index.md)
 | [textFrom](text-from.md) | [androidJvm]<br>@[Composable](https://developer.android.com/reference/kotlin/androidx/compose/runtime/Composable.html)<br>fun &lt;[T](text-from.md)&gt; [textFrom](text-from.md)(text: [T](text-from.md)?): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
 | [toDrawable](to-drawable.md) | [androidJvm]<br>@[Composable](https://developer.android.com/reference/kotlin/androidx/compose/runtime/Composable.html)<br>fun [Bitmap](https://developer.android.com/reference/kotlin/android/graphics/Bitmap.html).[toDrawable](to-drawable.md)(resources: [Resources](https://developer.android.com/reference/kotlin/android/content/res/Resources.html) = LocalContext.current.resources): [BitmapDrawable](https://developer.android.com/reference/kotlin/android/graphics/drawable/BitmapDrawable.html) |
 | [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238)(): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-
-## Properties
-
-| Name | Summary |
-|---|---|
-| [isClosed](is-closed.md) | [androidJvm]<br>val [DrawerState](https://developer.android.com/reference/kotlin/androidx/tv/material3/DrawerState.html).[isClosed](is-closed.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
-| [isFocused](is-focused.md) | [androidJvm]<br>val [MutableState](https://developer.android.com/reference/kotlin/androidx/compose/runtime/MutableState.html)&lt;[FocusState](https://developer.android.com/reference/kotlin/androidx/compose/ui/focus/FocusState.html)&gt;.[isFocused](is-focused.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html)<br>val [FocusState](https://developer.android.com/reference/kotlin/androidx/compose/ui/focus/FocusState.html).[isFocused](is-focused.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
-| [isNotFocused](is-not-focused.md) | [androidJvm]<br>val [MutableState](https://developer.android.com/reference/kotlin/androidx/compose/runtime/MutableState.html)&lt;[FocusState](https://developer.android.com/reference/kotlin/androidx/compose/ui/focus/FocusState.html)&gt;.[isNotFocused](is-not-focused.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html)<br>val [FocusState](https://developer.android.com/reference/kotlin/androidx/compose/ui/focus/FocusState.html).[isNotFocused](is-not-focused.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
-| [isOpen](is-open.md) | [androidJvm]<br>val [DrawerState](https://developer.android.com/reference/kotlin/androidx/tv/material3/DrawerState.html).[isOpen](is-open.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |

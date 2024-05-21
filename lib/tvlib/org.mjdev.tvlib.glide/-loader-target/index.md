@@ -13,6 +13,14 @@ Custom Glide simplified load target
 |---|---|
 | [LoaderTarget](-loader-target.md) | [androidJvm]<br>constructor(onLoadStarted: (drawable: [Drawable](https://developer.android.com/reference/kotlin/android/graphics/drawable/Drawable.html)?) -&gt; [Unit](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html)? = null, onLoadFinished: (drawable: [Drawable](https://developer.android.com/reference/kotlin/android/graphics/drawable/Drawable.html)?) -&gt; [Unit](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html)? = null)constructor(width: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) = SIZE_ORIGINAL, height: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) = SIZE_ORIGINAL, onLoadStarted: (drawable: [Drawable](https://developer.android.com/reference/kotlin/android/graphics/drawable/Drawable.html)?) -&gt; [Unit](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html)? = null, onLoadFinished: (drawable: [Drawable](https://developer.android.com/reference/kotlin/android/graphics/drawable/Drawable.html)?) -&gt; [Unit](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html)? = null) |
 
+## Properties
+
+| Name | Summary |
+|---|---|
+| [onLoadFinished](on-load-finished.md) | [androidJvm]<br>val [onLoadFinished](on-load-finished.md): (drawable: [Drawable](https://developer.android.com/reference/kotlin/android/graphics/drawable/Drawable.html)?) -&gt; [Unit](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html)? = null<br>Function1<@kotlin.ParameterName Drawable?, Unit>? on finish handler |
+| [onLoadStarted](on-load-started.md) | [androidJvm]<br>val [onLoadStarted](on-load-started.md): (drawable: [Drawable](https://developer.android.com/reference/kotlin/android/graphics/drawable/Drawable.html)?) -&gt; [Unit](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html)? = null<br>Function1<@kotlin.ParameterName Drawable?, Unit>? on start handler |
+| [request](index.md#865001242%2FProperties%2F-1596939238) | [androidJvm]<br>@[Nullable](https://developer.android.com/reference/kotlin/androidx/annotation/Nullable.html)<br>@get:[Nullable](https://developer.android.com/reference/kotlin/androidx/annotation/Nullable.html)<br>var [request](index.md#865001242%2FProperties%2F-1596939238): Request? |
+
 ## Functions
 
 | Name | Summary |
@@ -29,11 +37,3 @@ Custom Glide simplified load target
 | [onStop](index.md#2142417872%2FFunctions%2F-1596939238) | [androidJvm]<br>open override fun [onStop](index.md#2142417872%2FFunctions%2F-1596939238)() |
 | [removeCallback](index.md#-1043233133%2FFunctions%2F-1596939238) | [androidJvm]<br>override fun [removeCallback](index.md#-1043233133%2FFunctions%2F-1596939238)(@[NonNull](https://developer.android.com/reference/kotlin/androidx/annotation/NonNull.html)p0: SizeReadyCallback) |
 | [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238)(): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-
-## Properties
-
-| Name | Summary |
-|---|---|
-| [onLoadFinished](on-load-finished.md) | [androidJvm]<br>val [onLoadFinished](on-load-finished.md): (drawable: [Drawable](https://developer.android.com/reference/kotlin/android/graphics/drawable/Drawable.html)?) -&gt; [Unit](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html)? = null<br>Function1<@kotlin.ParameterName Drawable?, Unit>? on finish handler |
-| [onLoadStarted](on-load-started.md) | [androidJvm]<br>val [onLoadStarted](on-load-started.md): (drawable: [Drawable](https://developer.android.com/reference/kotlin/android/graphics/drawable/Drawable.html)?) -&gt; [Unit](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html)? = null<br>Function1<@kotlin.ParameterName Drawable?, Unit>? on start handler |
-| [request](index.md#865001242%2FProperties%2F-1596939238) | [androidJvm]<br>@[Nullable](https://developer.android.com/reference/kotlin/androidx/annotation/Nullable.html)<br>@get:[Nullable](https://developer.android.com/reference/kotlin/androidx/annotation/Nullable.html)<br>var [request](index.md#865001242%2FProperties%2F-1596939238): Request? |

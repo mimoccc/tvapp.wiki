@@ -3,7 +3,7 @@
 # AudioItem
 
 [androidJvm]\
-class [AudioItem](index.md) : [Serializable](https://developer.android.com/reference/kotlin/java/io/Serializable.html), [ItemAudio](../../org.mjdev.tvlib.interfaces/-item-audio/index.md), [ItemWithTitle](../../org.mjdev.tvlib.interfaces/-item-with-title/index.md)&lt;[String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)&gt; , [ItemWithImage](../../org.mjdev.tvlib.interfaces/-item-with-image/index.md)&lt;[Any](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-any/index.html)&gt; , [ItemWithUri](../../org.mjdev.tvlib.interfaces/-item-with-uri/index.md)&lt;[String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)&gt; , [ItemWithDescription](../../org.mjdev.tvlib.interfaces/-item-with-description/index.md)&lt;[String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)?&gt; , [ItemWithDate](../../org.mjdev.tvlib.interfaces/-item-with-date/index.md)
+class [AudioItem](index.md) : [Serializable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/Serializable.html), [ItemAudio](../../org.mjdev.tvlib.interfaces/-item-audio/index.md), [ItemWithTitle](../../org.mjdev.tvlib.interfaces/-item-with-title/index.md)&lt;[String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)&gt; , [ItemWithImage](../../org.mjdev.tvlib.interfaces/-item-with-image/index.md)&lt;[Any](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-any/index.html)&gt; , [ItemWithUri](../../org.mjdev.tvlib.interfaces/-item-with-uri/index.md)&lt;[String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)&gt; , [ItemWithDescription](../../org.mjdev.tvlib.interfaces/-item-with-description/index.md)&lt;[String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)?&gt; , [ItemWithDate](../../org.mjdev.tvlib.interfaces/-item-with-date/index.md)
 
 ## Constructors
 
@@ -16,14 +16,6 @@ class [AudioItem](index.md) : [Serializable](https://developer.android.com/refer
 | Name | Summary |
 |---|---|
 | [Companion](-companion/index.md) | [androidJvm]<br>object [Companion](-companion/index.md) |
-
-## Functions
-
-| Name | Summary |
-|---|---|
-| [equals](equals.md) | [androidJvm]<br>open operator override fun [equals](equals.md)(other: [Any](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-any/index.html)?): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
-| [hashCode](hash-code.md) | [androidJvm]<br>open override fun [hashCode](hash-code.md)(): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) |
-| [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238)(): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
 
 ## Properties
 
@@ -39,3 +31,11 @@ class [AudioItem](index.md) : [Serializable](https://developer.android.com/refer
 | [image](image.md) | [androidJvm]<br>open override var [image](image.md): [Any](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-any/index.html)? |
 | [title](title.md) | [androidJvm]<br>open override var [title](title.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)? |
 | [uri](uri.md) | [androidJvm]<br>open override var [uri](uri.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)? |
+
+## Functions
+
+| Name | Summary |
+|---|---|
+| [equals](equals.md) | [androidJvm]<br>open operator override fun [equals](equals.md)(other: [Any](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-any/index.html)?): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
+| [hashCode](hash-code.md) | [androidJvm]<br>open override fun [hashCode](hash-code.md)(): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) |
+| [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238)(): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |

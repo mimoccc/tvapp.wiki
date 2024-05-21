@@ -11,6 +11,13 @@ class [MyAppWidgetReceiver](index.md) : [GlanceAppWidgetReceiver](https://develo
 |---|---|
 | [MyAppWidgetReceiver](-my-app-widget-receiver.md) | [androidJvm]<br>constructor() |
 
+## Properties
+
+| Name | Summary |
+|---|---|
+| [coroutineContext](index.md#-2008644872%2FProperties%2F-912451524) | [androidJvm]<br>open val [coroutineContext](index.md#-2008644872%2FProperties%2F-912451524): [CoroutineContext](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.coroutines/-coroutine-context/index.html) |
+| [glanceAppWidget](glance-app-widget.md) | [androidJvm]<br>open override val [glanceAppWidget](glance-app-widget.md): [GlanceAppWidget](https://developer.android.com/reference/kotlin/androidx/glance/appwidget/GlanceAppWidget.html) |
+
 ## Functions
 
 | Name | Summary |
@@ -44,10 +51,3 @@ class [MyAppWidgetReceiver](index.md) : [GlanceAppWidgetReceiver](https://develo
 | [setResultData](index.md#44586972%2FFunctions%2F-912451524) | [androidJvm]<br>fun [setResultData](index.md#44586972%2FFunctions%2F-912451524)(p0: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)) |
 | [setResultExtras](index.md#1065610694%2FFunctions%2F-912451524) | [androidJvm]<br>fun [setResultExtras](index.md#1065610694%2FFunctions%2F-912451524)(p0: [Bundle](https://developer.android.com/reference/kotlin/android/os/Bundle.html)) |
 | [toString](../-refresh-action/index.md#1616463040%2FFunctions%2F-912451524) | [androidJvm]<br>open fun [toString](../-refresh-action/index.md#1616463040%2FFunctions%2F-912451524)(): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-
-## Properties
-
-| Name | Summary |
-|---|---|
-| [coroutineContext](index.md#-2008644872%2FProperties%2F-912451524) | [androidJvm]<br>open val [coroutineContext](index.md#-2008644872%2FProperties%2F-912451524): [CoroutineContext](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.coroutines/-coroutine-context/index.html) |
-| [glanceAppWidget](glance-app-widget.md) | [androidJvm]<br>open override val [glanceAppWidget](glance-app-widget.md): [GlanceAppWidget](https://developer.android.com/reference/kotlin/androidx/glance/appwidget/GlanceAppWidget.html) |

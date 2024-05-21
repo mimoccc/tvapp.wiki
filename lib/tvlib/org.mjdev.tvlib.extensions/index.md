@@ -7,7 +7,7 @@
 | Name | Summary |
 |---|---|
 | [AnimExt](-anim-ext/index.md) | [androidJvm]<br>object [AnimExt](-anim-ext/index.md) |
-| [AnimType](index.md#1759378358%2FClasslikes%2F-1596939238) | [androidJvm]<br>typealias [AnimType](index.md#1759378358%2FClasslikes%2F-1596939238)&lt;[T](index.md#1759378358%2FClasslikes%2F-1596939238)&gt; = @[JvmSuppressWildcards](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.jvm/-jvm-suppress-wildcards/index.html)[AnimatedContentTransitionScope](https://developer.android.com/reference/kotlin/androidx/compose/animation/AnimatedContentTransitionScope.html)&lt;[NavBackStackEntry](https://developer.android.com/reference/kotlin/androidx/navigation/NavBackStackEntry.html)&gt;.() -&gt; [T](index.md#1759378358%2FClasslikes%2F-1596939238)? |
+| [AnimType](-anim-type/index.md) | [androidJvm]<br>typealias [AnimType](-anim-type/index.md)&lt;[T](-anim-type/index.md)&gt; = @[JvmSuppressWildcards](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.jvm/-jvm-suppress-wildcards/index.html)[AnimatedContentTransitionScope](https://developer.android.com/reference/kotlin/androidx/compose/animation/AnimatedContentTransitionScope.html)&lt;[NavBackStackEntry](https://developer.android.com/reference/kotlin/androidx/navigation/NavBackStackEntry.html)&gt;.() -&gt; [T](-anim-type/index.md)? |
 | [ApiResponseExt](-api-response-ext/index.md) | [androidJvm]<br>object [ApiResponseExt](-api-response-ext/index.md) |
 | [BitmapExt](-bitmap-ext/index.md) | [androidJvm]<br>object [BitmapExt](-bitmap-ext/index.md) |
 | [ColorExt](-color-ext/index.md) | [androidJvm]<br>object [ColorExt](-color-ext/index.md) |

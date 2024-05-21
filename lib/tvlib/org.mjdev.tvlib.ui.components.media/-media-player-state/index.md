@@ -19,6 +19,23 @@ class [MediaPlayerState](index.md)(@Json(name = &quot;context&quot;, ignore = tr
 |---|---|
 | [Companion](-companion/index.md) | [androidJvm]<br>object [Companion](-companion/index.md) |
 
+## Properties
+
+| Name | Summary |
+|---|---|
+| [context](context.md) | [androidJvm]<br>val [context](context.md): [Context](https://developer.android.com/reference/kotlin/android/content/Context.html)? = null |
+| [currentItem](current-item.md) | [androidJvm]<br>@Json(name = &quot;current_item&quot;, ignore = true)<br>val [currentItem](current-item.md): [MediaItem](https://developer.android.com/reference/kotlin/androidx/media3/common/MediaItem.html) |
+| [currentItemIndex](current-item-index.md) | [androidJvm]<br>@Json(name = &quot;current_item_index&quot;)<br>var [currentItemIndex](current-item-index.md): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) |
+| [currentPosition](current-position.md) | [androidJvm]<br>@Json(name = &quot;current_position&quot;)<br>var [currentPosition](current-position.md): [Long](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html) |
+| [error](error.md) | [androidJvm]<br>@Json(name = &quot;error&quot;, ignore = true)<br>var [error](error.md): [Exception](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-exception/index.html)? |
+| [hasMediaToPlay](has-media-to-play.md) | [androidJvm]<br>@Json(name = &quot;has_media_to_play&quot;, ignore = true)<br>val [hasMediaToPlay](has-media-to-play.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
+| [isAutoPlay](is-auto-play.md) | [androidJvm]<br>@Json(name = &quot;is_auto_play&quot;, ignore = true)<br>val [isAutoPlay](is-auto-play.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
+| [isPlaying](is-playing.md) | [androidJvm]<br>@Json(name = &quot;is_playing&quot;)<br>var [isPlaying](is-playing.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
+| [mediaItems](media-items.md) | [androidJvm]<br>@Json(name = &quot;media_items&quot;)<br>var [mediaItems](media-items.md): [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[MediaItem](https://developer.android.com/reference/kotlin/androidx/media3/common/MediaItem.html)&gt; |
+| [onError](on-error.md) | [androidJvm]<br>val [onError](on-error.md): [MediaPlayerState](index.md).(e: [Throwable](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-throwable/index.html)) -&gt; [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
+| [player](player.md) | [androidJvm]<br>@Json(name = &quot;player&quot;, ignore = true)<br>var [player](player.md): [IMediaPlayer](../-i-media-player/index.md) |
+| [playNextOnError](play-next-on-error.md) | [androidJvm]<br>val [playNextOnError](play-next-on-error.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) = true |
+
 ## Functions
 
 | Name | Summary |
@@ -69,20 +86,3 @@ class [MediaPlayerState](index.md)(@Json(name = &quot;context&quot;, ignore = tr
 | [startPlay](start-play.md) | [androidJvm]<br>fun [startPlay](start-play.md)() |
 | [stop](stop.md) | [androidJvm]<br>fun [stop](stop.md)() |
 | [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238)(): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-
-## Properties
-
-| Name | Summary |
-|---|---|
-| [context](context.md) | [androidJvm]<br>val [context](context.md): [Context](https://developer.android.com/reference/kotlin/android/content/Context.html)? = null |
-| [currentItem](current-item.md) | [androidJvm]<br>@Json(name = &quot;current_item&quot;, ignore = true)<br>val [currentItem](current-item.md): [MediaItem](https://developer.android.com/reference/kotlin/androidx/media3/common/MediaItem.html) |
-| [currentItemIndex](current-item-index.md) | [androidJvm]<br>@Json(name = &quot;current_item_index&quot;)<br>var [currentItemIndex](current-item-index.md): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) |
-| [currentPosition](current-position.md) | [androidJvm]<br>@Json(name = &quot;current_position&quot;)<br>var [currentPosition](current-position.md): [Long](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html) |
-| [error](error.md) | [androidJvm]<br>@Json(name = &quot;error&quot;, ignore = true)<br>var [error](error.md): [Exception](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-exception/index.html)? |
-| [hasMediaToPlay](has-media-to-play.md) | [androidJvm]<br>@Json(name = &quot;has_media_to_play&quot;, ignore = true)<br>val [hasMediaToPlay](has-media-to-play.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
-| [isAutoPlay](is-auto-play.md) | [androidJvm]<br>@Json(name = &quot;is_auto_play&quot;, ignore = true)<br>val [isAutoPlay](is-auto-play.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
-| [isPlaying](is-playing.md) | [androidJvm]<br>@Json(name = &quot;is_playing&quot;)<br>var [isPlaying](is-playing.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
-| [mediaItems](media-items.md) | [androidJvm]<br>@Json(name = &quot;media_items&quot;)<br>var [mediaItems](media-items.md): [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[MediaItem](https://developer.android.com/reference/kotlin/androidx/media3/common/MediaItem.html)&gt; |
-| [onError](on-error.md) | [androidJvm]<br>val [onError](on-error.md): [MediaPlayerState](index.md).(e: [Throwable](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-throwable/index.html)) -&gt; [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
-| [player](player.md) | [androidJvm]<br>@Json(name = &quot;player&quot;, ignore = true)<br>var [player](player.md): [IMediaPlayer](../-i-media-player/index.md) |
-| [playNextOnError](play-next-on-error.md) | [androidJvm]<br>val [playNextOnError](play-next-on-error.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) = true |

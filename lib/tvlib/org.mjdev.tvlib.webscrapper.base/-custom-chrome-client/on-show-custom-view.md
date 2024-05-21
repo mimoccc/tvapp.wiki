@@ -5,4 +5,13 @@
 [androidJvm]\
 open override fun [onShowCustomView](on-show-custom-view.md)(view: [View](https://developer.android.com/reference/kotlin/android/view/View.html)?, callback: [WebChromeClient.CustomViewCallback](https://developer.android.com/reference/kotlin/android/webkit/WebChromeClient.CustomViewCallback.html)?)
 
-open override fun [onShowCustomView](on-show-custom-view.md)(view: [View](https://developer.android.com/reference/kotlin/android/view/View.html)?, requestedOrientation: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html), callback: [WebChromeClient.CustomViewCallback](https://developer.android.com/reference/kotlin/android/webkit/WebChromeClient.CustomViewCallback.html)?)
+[androidJvm]\
+open override fun [~~onShowCustomView~~](on-show-custom-view.md)(view: [View](https://developer.android.com/reference/kotlin/android/view/View.html)?, requestedOrientation: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html), callback: [WebChromeClient.CustomViewCallback](https://developer.android.com/reference/kotlin/android/webkit/WebChromeClient.CustomViewCallback.html)?)
+
+---
+
+### Deprecated
+
+Deprecated in Java
+
+---

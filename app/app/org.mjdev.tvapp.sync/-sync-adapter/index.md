@@ -17,6 +17,14 @@ class [SyncAdapter](index.md)(context: [Context](https://developer.android.com/r
 |---|---|
 | [Companion](-companion/index.md) | [androidJvm]<br>object [Companion](-companion/index.md) |
 
+## Properties
+
+| Name | Summary |
+|---|---|
+| [apiService](api-service.md) | [androidJvm]<br>val [apiService](api-service.md): [ApiService](../../org.mjdev.tvapp.repository/-api-service/index.md) |
+| [dao](dao.md) | [androidJvm]<br>val [dao](dao.md): [DAO](../../org.mjdev.tvapp.database/-d-a-o/index.md) |
+| [movieDao](movie-dao.md) | [androidJvm]<br>val [movieDao](movie-dao.md): Box&lt;[Media](../../org.mjdev.tvapp.data.local/-media/index.md)&gt; |
+
 ## Functions
 
 | Name | Summary |
@@ -30,11 +38,3 @@ class [SyncAdapter](index.md)(context: [Context](https://developer.android.com/r
 | [onSyncCanceled](index.md#-1596679089%2FFunctions%2F-912451524) | [androidJvm]<br>open fun [onSyncCanceled](index.md#-1596679089%2FFunctions%2F-912451524)()<br>open fun [onSyncCanceled](index.md#462975537%2FFunctions%2F-912451524)(p0: [Thread](https://developer.android.com/reference/kotlin/java/lang/Thread.html)) |
 | [onUnsyncableAccount](index.md#764819384%2FFunctions%2F-912451524) | [androidJvm]<br>open fun [onUnsyncableAccount](index.md#764819384%2FFunctions%2F-912451524)(): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
 | [toString](../../org.mjdev.tvapp.widget/-refresh-action/index.md#1616463040%2FFunctions%2F-912451524) | [androidJvm]<br>open fun [toString](../../org.mjdev.tvapp.widget/-refresh-action/index.md#1616463040%2FFunctions%2F-912451524)(): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-
-## Properties
-
-| Name | Summary |
-|---|---|
-| [apiService](api-service.md) | [androidJvm]<br>val [apiService](api-service.md): [ApiService](../../org.mjdev.tvapp.repository/-api-service/index.md) |
-| [dao](dao.md) | [androidJvm]<br>val [dao](dao.md): [DAO](../../org.mjdev.tvapp.database/-d-a-o/index.md) |
-| [movieDao](movie-dao.md) | [androidJvm]<br>val [movieDao](movie-dao.md): Box&lt;[Media](../../org.mjdev.tvapp.data.local/-media/index.md)&gt; |

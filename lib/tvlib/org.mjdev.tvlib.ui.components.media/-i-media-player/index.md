@@ -17,6 +17,12 @@ interface [IMediaPlayer](index.md) : [Player](https://developer.android.com/refe
 |---|---|
 | [Companion](-companion/index.md) | [androidJvm]<br>object [Companion](-companion/index.md) |
 
+## Properties
+
+| Name | Summary |
+|---|---|
+| [context](context.md) | [androidJvm]<br>abstract val [context](context.md): [Context](https://developer.android.com/reference/kotlin/android/content/Context.html) |
+
 ## Functions
 
 | Name | Summary |
@@ -143,9 +149,3 @@ interface [IMediaPlayer](index.md) : [Player](https://developer.android.com/refe
 | [setVolume](index.md#-435309034%2FFunctions%2F-1596939238) | [androidJvm]<br>abstract fun [setVolume](index.md#-435309034%2FFunctions%2F-1596939238)(@[FloatRange](https://developer.android.com/reference/kotlin/androidx/annotation/FloatRange.html)(from = 0.0, to = 1.0)p0: [Float](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-float/index.html)) |
 | [stop](stop.md) | [androidJvm]<br>abstract override fun [stop](stop.md)() |
 | [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238)(): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-
-## Properties
-
-| Name | Summary |
-|---|---|
-| [context](context.md) | [androidJvm]<br>abstract val [context](context.md): [Context](https://developer.android.com/reference/kotlin/android/content/Context.html) |

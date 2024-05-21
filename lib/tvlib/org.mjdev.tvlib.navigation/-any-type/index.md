@@ -5,6 +5,13 @@
 [androidJvm]\
 object [AnyType](index.md) : [NavType](https://developer.android.com/reference/kotlin/androidx/navigation/NavType.html)&lt;[Any](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-any/index.html)?&gt;
 
+## Properties
+
+| Name | Summary |
+|---|---|
+| [isNullableAllowed](index.md#-1781407512%2FProperties%2F-1596939238) | [androidJvm]<br>open val [isNullableAllowed](index.md#-1781407512%2FProperties%2F-1596939238): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
+| [name](index.md#798501770%2FProperties%2F-1596939238) | [androidJvm]<br>open val [name](index.md#798501770%2FProperties%2F-1596939238): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+
 ## Functions
 
 | Name | Summary |
@@ -17,10 +24,3 @@ object [AnyType](index.md) : [NavType](https://developer.android.com/reference/k
 | [put](put.md) | [androidJvm]<br>open override fun [put](put.md)(bundle: [Bundle](https://developer.android.com/reference/kotlin/android/os/Bundle.html), key: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html), value: [Any](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-any/index.html)?) |
 | [serializeAsValue](index.md#-850272500%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [serializeAsValue](index.md#-850272500%2FFunctions%2F-1596939238)(value: [Any](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-any/index.html)?): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
 | [toString](index.md#-1543076151%2FFunctions%2F-1596939238) | [androidJvm]<br>open override fun [toString](index.md#-1543076151%2FFunctions%2F-1596939238)(): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-
-## Properties
-
-| Name | Summary |
-|---|---|
-| [isNullableAllowed](index.md#-1781407512%2FProperties%2F-1596939238) | [androidJvm]<br>open val [isNullableAllowed](index.md#-1781407512%2FProperties%2F-1596939238): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
-| [name](index.md#798501770%2FProperties%2F-1596939238) | [androidJvm]<br>open val [name](index.md#798501770%2FProperties%2F-1596939238): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |

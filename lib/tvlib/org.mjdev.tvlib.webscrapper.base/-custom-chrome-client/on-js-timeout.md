@@ -3,4 +3,12 @@
 # onJsTimeout
 
 [androidJvm]\
-open override fun [onJsTimeout](on-js-timeout.md)(): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html)
+open override fun [~~onJsTimeout~~](on-js-timeout.md)(): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html)
+
+---
+
+### Deprecated
+
+Deprecated in Java
+
+---

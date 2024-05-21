@@ -17,6 +17,13 @@ class [SyncService](index.md) : [Service](https://developer.android.com/referenc
 |---|---|
 | [Companion](-companion/index.md) | [androidJvm]<br>object [Companion](-companion/index.md) |
 
+## Properties
+
+| Name | Summary |
+|---|---|
+| [apiService](api-service.md) | [androidJvm]<br>@Inject<br>lateinit var [apiService](api-service.md): [ApiService](../../org.mjdev.tvapp.repository/-api-service/index.md) |
+| [dao](dao.md) | [androidJvm]<br>@Inject<br>lateinit var [dao](dao.md): [DAO](../../org.mjdev.tvapp.database/-d-a-o/index.md) |
+
 ## Functions
 
 | Name | Summary |
@@ -167,10 +174,3 @@ class [SyncService](index.md) : [Service](https://developer.android.com/referenc
 | [unregisterDeviceIdChangeListener](../../org.mjdev.tvapp.sync.auth/-authenticator-service/index.md#-1253598297%2FFunctions%2F-912451524) | [androidJvm]<br>open override fun [unregisterDeviceIdChangeListener](../../org.mjdev.tvapp.sync.auth/-authenticator-service/index.md#-1253598297%2FFunctions%2F-912451524)(p0: [IntConsumer](https://developer.android.com/reference/kotlin/java/util/function/IntConsumer.html)) |
 | [unregisterReceiver](../../org.mjdev.tvapp.sync.auth/-authenticator-service/index.md#1949248458%2FFunctions%2F-912451524) | [androidJvm]<br>open override fun [unregisterReceiver](../../org.mjdev.tvapp.sync.auth/-authenticator-service/index.md#1949248458%2FFunctions%2F-912451524)(p0: [BroadcastReceiver](https://developer.android.com/reference/kotlin/android/content/BroadcastReceiver.html)) |
 | [updateServiceGroup](../../org.mjdev.tvapp.sync.auth/-authenticator-service/index.md#178246991%2FFunctions%2F-912451524) | [androidJvm]<br>open override fun [updateServiceGroup](../../org.mjdev.tvapp.sync.auth/-authenticator-service/index.md#178246991%2FFunctions%2F-912451524)(p0: [ServiceConnection](https://developer.android.com/reference/kotlin/android/content/ServiceConnection.html), p1: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html), p2: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html)) |
-
-## Properties
-
-| Name | Summary |
-|---|---|
-| [apiService](api-service.md) | [androidJvm]<br>@Inject<br>lateinit var [apiService](api-service.md): [ApiService](../../org.mjdev.tvapp.repository/-api-service/index.md) |
-| [dao](dao.md) | [androidJvm]<br>@Inject<br>lateinit var [dao](dao.md): [DAO](../../org.mjdev.tvapp.database/-d-a-o/index.md) |

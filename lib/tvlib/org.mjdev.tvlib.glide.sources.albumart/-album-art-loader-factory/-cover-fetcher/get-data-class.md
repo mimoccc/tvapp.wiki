@@ -3,4 +3,4 @@
 # getDataClass
 
 [androidJvm]\
-open override fun [getDataClass](get-data-class.md)(): [Class](https://developer.android.com/reference/kotlin/java/lang/Class.html)&lt;[InputStream](https://developer.android.com/reference/kotlin/java/io/InputStream.html)?&gt;
+open override fun [getDataClass](get-data-class.md)(): [Class](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html)&lt;[InputStream](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html)?&gt;

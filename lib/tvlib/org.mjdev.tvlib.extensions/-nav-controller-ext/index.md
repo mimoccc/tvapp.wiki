@@ -5,6 +5,12 @@
 [androidJvm]\
 object [NavControllerExt](index.md)
 
+## Properties
+
+| Name | Summary |
+|---|---|
+| [currentRoute](current-route.md) | [androidJvm]<br>val [NavHostController](https://developer.android.com/reference/kotlin/androidx/navigation/NavHostController.html).[currentRoute](current-route.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)? |
+
 ## Functions
 
 | Name | Summary |
@@ -15,9 +21,3 @@ object [NavControllerExt](index.md)
 | [open](open.md) | [androidJvm]<br>@[MainThread](https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html)<br>inline fun &lt;[T](open.md) : [Screen](../../org.mjdev.tvlib.screen/-screen/index.md)&gt; [NavHostController](https://developer.android.com/reference/kotlin/androidx/navigation/NavHostController.html).[open](open.md)(vararg values: [Any](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-any/index.html)?)<br>@[MainThread](https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html)<br>fun [NavHostController](https://developer.android.com/reference/kotlin/androidx/navigation/NavHostController.html).[open](open.md)(route: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)?) |
 | [openAsTop](open-as-top.md) | [androidJvm]<br>@[MainThread](https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html)<br>inline fun &lt;[T](open-as-top.md) : [Screen](../../org.mjdev.tvlib.screen/-screen/index.md)&gt; [NavHostController](https://developer.android.com/reference/kotlin/androidx/navigation/NavHostController.html).[openAsTop](open-as-top.md)(vararg values: [Any](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-any/index.html)?) |
 | [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238)(): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-
-## Properties
-
-| Name | Summary |
-|---|---|
-| [currentRoute](current-route.md) | [androidJvm]<br>val [NavHostController](https://developer.android.com/reference/kotlin/androidx/navigation/NavHostController.html).[currentRoute](current-route.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)? |

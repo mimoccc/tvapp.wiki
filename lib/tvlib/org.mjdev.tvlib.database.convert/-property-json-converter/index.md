@@ -3,13 +3,13 @@
 # PropertyJsonConverter
 
 [androidJvm]\
-open class [PropertyJsonConverter](index.md)&lt;[T](index.md) : [Any](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-any/index.html)&gt;(cls: [Class](https://developer.android.com/reference/kotlin/java/lang/Class.html)&lt;[T](index.md)&gt;) : PropertyConverter&lt;[T](index.md), [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)&gt;
+open class [PropertyJsonConverter](index.md)&lt;[T](index.md) : [Any](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-any/index.html)&gt;(cls: [Class](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html)&lt;[T](index.md)&gt;) : PropertyConverter&lt;[T](index.md), [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)&gt;
 
 ## Constructors
 
 | | |
 |---|---|
-| [PropertyJsonConverter](-property-json-converter.md) | [androidJvm]<br>constructor(cls: [Class](https://developer.android.com/reference/kotlin/java/lang/Class.html)&lt;[T](index.md)&gt;) |
+| [PropertyJsonConverter](-property-json-converter.md) | [androidJvm]<br>constructor(cls: [Class](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html)&lt;[T](index.md)&gt;) |
 
 ## Functions
 

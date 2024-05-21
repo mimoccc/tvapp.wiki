@@ -17,6 +17,26 @@ abstract class [DomTreeElement](index.md) : [CssSelectable](../-css-selectable/i
 |---|---|
 | [DomTreeElement](-dom-tree-element.md) | [androidJvm]<br>constructor() |
 
+## Properties
+
+| Name | Summary |
+|---|---|
+| [allElements](all-elements.md) | [androidJvm]<br>val [allElements](all-elements.md): [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[DocElement](../-doc-element/index.md)&gt; |
+| [children](children.md) | [androidJvm]<br>val [children](children.md): [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[DocElement](../-doc-element/index.md)&gt; |
+| [eachAnchor](each-anchor.md) | [androidJvm]<br>val [eachAnchor](each-anchor.md): [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[DocElement](../-doc-element/index.md)&gt; |
+| [eachAudio](each-audio.md) | [androidJvm]<br>val [eachAudio](each-audio.md): [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[DocElement](../-doc-element/index.md)&gt; |
+| [eachHref](each-href.md) | [androidJvm]<br>val [eachHref](each-href.md): [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)&gt; |
+| [eachImage](each-image.md) | [androidJvm]<br>val [eachImage](each-image.md): [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[DocElement](../-doc-element/index.md)&gt; |
+| [eachPicture](each-picture.md) | [androidJvm]<br>val [eachPicture](each-picture.md): [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[DocElement](../-doc-element/index.md)&gt; |
+| [eachSrc](each-src.md) | [androidJvm]<br>val [eachSrc](each-src.md): [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)&gt; |
+| [eachVideo](each-video.md) | [androidJvm]<br>val [eachVideo](each-video.md): [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[DocElement](../-doc-element/index.md)&gt; |
+| [element](element.md) | [androidJvm]<br>abstract val [element](element.md): Element |
+| [html](html.md) | [androidJvm]<br>val [html](html.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [outerHtml](outer-html.md) | [androidJvm]<br>val [outerHtml](outer-html.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [relaxed](relaxed.md) | [androidJvm]<br>abstract val [relaxed](relaxed.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
+| [text](text.md) | [androidJvm]<br>val [text](text.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [toCssSelector](../-css-selectable/to-css-selector.md) | [androidJvm]<br>abstract val [toCssSelector](../-css-selectable/to-css-selector.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+
 ## Functions
 
 | Name | Summary |
@@ -158,23 +178,3 @@ abstract class [DomTreeElement](index.md) : [CssSelectable](../-css-selectable/i
 | [var](../../org.mjdev.tvlib.webscrapper.select.html5/var.md) | [androidJvm]<br>fun &lt;[T](../../org.mjdev.tvlib.webscrapper.select.html5/var.md)&gt; [CssSelectable](../-css-selectable/index.md).[var](../../org.mjdev.tvlib.webscrapper.select.html5/var.md)(cssSelector: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, init: [CssSelector](../-css-selector/index.md).() -&gt; [T](../../org.mjdev.tvlib.webscrapper.select.html5/var.md)): [T](../../org.mjdev.tvlib.webscrapper.select.html5/var.md) |
 | [video](../../org.mjdev.tvlib.webscrapper.select.html5/video.md) | [androidJvm]<br>fun &lt;[T](../../org.mjdev.tvlib.webscrapper.select.html5/video.md)&gt; [CssSelectable](../-css-selectable/index.md).[video](../../org.mjdev.tvlib.webscrapper.select.html5/video.md)(cssSelector: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, init: [CssSelector](../-css-selector/index.md).() -&gt; [T](../../org.mjdev.tvlib.webscrapper.select.html5/video.md)): [T](../../org.mjdev.tvlib.webscrapper.select.html5/video.md) |
 | [wbr](../../org.mjdev.tvlib.webscrapper.select.html5/wbr.md) | [androidJvm]<br>fun &lt;[T](../../org.mjdev.tvlib.webscrapper.select.html5/wbr.md)&gt; [CssSelectable](../-css-selectable/index.md).[wbr](../../org.mjdev.tvlib.webscrapper.select.html5/wbr.md)(cssSelector: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, init: [CssSelector](../-css-selector/index.md).() -&gt; [T](../../org.mjdev.tvlib.webscrapper.select.html5/wbr.md)): [T](../../org.mjdev.tvlib.webscrapper.select.html5/wbr.md) |
-
-## Properties
-
-| Name | Summary |
-|---|---|
-| [allElements](all-elements.md) | [androidJvm]<br>val [allElements](all-elements.md): [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[DocElement](../-doc-element/index.md)&gt; |
-| [children](children.md) | [androidJvm]<br>val [children](children.md): [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[DocElement](../-doc-element/index.md)&gt; |
-| [eachAnchor](each-anchor.md) | [androidJvm]<br>val [eachAnchor](each-anchor.md): [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[DocElement](../-doc-element/index.md)&gt; |
-| [eachAudio](each-audio.md) | [androidJvm]<br>val [eachAudio](each-audio.md): [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[DocElement](../-doc-element/index.md)&gt; |
-| [eachHref](each-href.md) | [androidJvm]<br>val [eachHref](each-href.md): [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)&gt; |
-| [eachImage](each-image.md) | [androidJvm]<br>val [eachImage](each-image.md): [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[DocElement](../-doc-element/index.md)&gt; |
-| [eachPicture](each-picture.md) | [androidJvm]<br>val [eachPicture](each-picture.md): [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[DocElement](../-doc-element/index.md)&gt; |
-| [eachSrc](each-src.md) | [androidJvm]<br>val [eachSrc](each-src.md): [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)&gt; |
-| [eachVideo](each-video.md) | [androidJvm]<br>val [eachVideo](each-video.md): [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[DocElement](../-doc-element/index.md)&gt; |
-| [element](element.md) | [androidJvm]<br>abstract val [element](element.md): Element |
-| [html](html.md) | [androidJvm]<br>val [html](html.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [outerHtml](outer-html.md) | [androidJvm]<br>val [outerHtml](outer-html.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [relaxed](relaxed.md) | [androidJvm]<br>abstract val [relaxed](relaxed.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
-| [text](text.md) | [androidJvm]<br>val [text](text.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [toCssSelector](../-css-selectable/to-css-selector.md) | [androidJvm]<br>abstract val [toCssSelector](../-css-selectable/to-css-selector.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |

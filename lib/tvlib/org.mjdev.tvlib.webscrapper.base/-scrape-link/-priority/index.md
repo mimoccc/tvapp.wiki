@@ -24,23 +24,24 @@ enum [Priority](index.md) : [Enum](https://kotlinlang.org/api/latest/jvm/stdlib/
 |---|---|
 | [Companion](-companion/index.md) | [androidJvm]<br>object [Companion](-companion/index.md) |
 
+## Properties
+
+| Name | Summary |
+|---|---|
+| [entries](entries.md) | [androidJvm]<br>val [entries](entries.md): [EnumEntries](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.enums/-enum-entries/index.html)&lt;[ScrapeLink.Priority](index.md)&gt;<br>Returns a representation of an immutable list of all enum entries, in the order they're declared. |
+| [name](-preview/index.md#-372974862%2FProperties%2F-1596939238) | [androidJvm]<br>val [name](-preview/index.md#-372974862%2FProperties%2F-1596939238): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [ordinal](-preview/index.md#-739389684%2FProperties%2F-1596939238) | [androidJvm]<br>val [ordinal](-preview/index.md#-739389684%2FProperties%2F-1596939238): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) |
+| [priority](priority.md) | [androidJvm]<br>val [priority](priority.md): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) = 0 |
+| [word](word.md) | [androidJvm]<br>val [word](word.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+
 ## Functions
 
 | Name | Summary |
 |---|---|
 | [compareTo](-preview/index.md#565224029%2FFunctions%2F-1596939238) | [androidJvm]<br>operator override fun [compareTo](-preview/index.md#565224029%2FFunctions%2F-1596939238)(other: [ScrapeLink.Priority](index.md)): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) |
 | [equals](-preview/index.md#-1009559292%2FFunctions%2F-1596939238) | [androidJvm]<br>operator override fun [equals](-preview/index.md#-1009559292%2FFunctions%2F-1596939238)(other: [Any](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-any/index.html)?): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
-| [getDeclaringClass](-preview/index.md#-131535050%2FFunctions%2F-1596939238) | [androidJvm]<br>fun [getDeclaringClass](-preview/index.md#-131535050%2FFunctions%2F-1596939238)(): [Class](https://developer.android.com/reference/kotlin/java/lang/Class.html)&lt;[ScrapeLink.Priority](index.md)&gt; |
+| [getDeclaringClass](-preview/index.md#-131535050%2FFunctions%2F-1596939238) | [androidJvm]<br>fun [getDeclaringClass](-preview/index.md#-131535050%2FFunctions%2F-1596939238)(): [Class](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html)&lt;[ScrapeLink.Priority](index.md)&gt; |
 | [hashCode](-preview/index.md#446421858%2FFunctions%2F-1596939238) | [androidJvm]<br>override fun [hashCode](-preview/index.md#446421858%2FFunctions%2F-1596939238)(): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) |
 | [toString](-preview/index.md#268255793%2FFunctions%2F-1596939238) | [androidJvm]<br>open override fun [toString](-preview/index.md#268255793%2FFunctions%2F-1596939238)(): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
 | [valueOf](value-of.md) | [androidJvm]<br>fun [valueOf](value-of.md)(value: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)): [ScrapeLink.Priority](index.md)<br>Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.) |
 | [values](values.md) | [androidJvm]<br>fun [values](values.md)(): [Array](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-array/index.html)&lt;[ScrapeLink.Priority](index.md)&gt;<br>Returns an array containing the constants of this enum type, in the order they're declared. |
-
-## Properties
-
-| Name | Summary |
-|---|---|
-| [name](-preview/index.md#-372974862%2FProperties%2F-1596939238) | [androidJvm]<br>val [name](-preview/index.md#-372974862%2FProperties%2F-1596939238): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [ordinal](-preview/index.md#-739389684%2FProperties%2F-1596939238) | [androidJvm]<br>val [ordinal](-preview/index.md#-739389684%2FProperties%2F-1596939238): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) |
-| [priority](priority.md) | [androidJvm]<br>val [priority](priority.md): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) = 0 |
-| [word](word.md) | [androidJvm]<br>val [word](word.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |

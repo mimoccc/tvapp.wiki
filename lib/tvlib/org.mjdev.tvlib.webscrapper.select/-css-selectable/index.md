@@ -17,6 +17,12 @@ abstract class [CssSelectable](index.md)
 |---|---|
 | [CssSelectable](-css-selectable.md) | [androidJvm]<br>constructor() |
 
+## Properties
+
+| Name | Summary |
+|---|---|
+| [toCssSelector](to-css-selector.md) | [androidJvm]<br>abstract val [toCssSelector](to-css-selector.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+
 ## Functions
 
 | Name | Summary |
@@ -154,9 +160,3 @@ abstract class [CssSelectable](index.md)
 | [var](../../org.mjdev.tvlib.webscrapper.select.html5/var.md) | [androidJvm]<br>fun &lt;[T](../../org.mjdev.tvlib.webscrapper.select.html5/var.md)&gt; [CssSelectable](index.md).[var](../../org.mjdev.tvlib.webscrapper.select.html5/var.md)(cssSelector: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, init: [CssSelector](../-css-selector/index.md).() -&gt; [T](../../org.mjdev.tvlib.webscrapper.select.html5/var.md)): [T](../../org.mjdev.tvlib.webscrapper.select.html5/var.md) |
 | [video](../../org.mjdev.tvlib.webscrapper.select.html5/video.md) | [androidJvm]<br>fun &lt;[T](../../org.mjdev.tvlib.webscrapper.select.html5/video.md)&gt; [CssSelectable](index.md).[video](../../org.mjdev.tvlib.webscrapper.select.html5/video.md)(cssSelector: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, init: [CssSelector](../-css-selector/index.md).() -&gt; [T](../../org.mjdev.tvlib.webscrapper.select.html5/video.md)): [T](../../org.mjdev.tvlib.webscrapper.select.html5/video.md) |
 | [wbr](../../org.mjdev.tvlib.webscrapper.select.html5/wbr.md) | [androidJvm]<br>fun &lt;[T](../../org.mjdev.tvlib.webscrapper.select.html5/wbr.md)&gt; [CssSelectable](index.md).[wbr](../../org.mjdev.tvlib.webscrapper.select.html5/wbr.md)(cssSelector: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, init: [CssSelector](../-css-selector/index.md).() -&gt; [T](../../org.mjdev.tvlib.webscrapper.select.html5/wbr.md)): [T](../../org.mjdev.tvlib.webscrapper.select.html5/wbr.md) |
-
-## Properties
-
-| Name | Summary |
-|---|---|
-| [toCssSelector](to-css-selector.md) | [androidJvm]<br>abstract val [toCssSelector](to-css-selector.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |

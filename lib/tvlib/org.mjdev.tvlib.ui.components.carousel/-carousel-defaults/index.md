@@ -14,6 +14,13 @@ object [CarouselDefaults](index.md)
 | [ScrollPauseHandle](-scroll-pause-handle/index.md) | [androidJvm]<br>interface [ScrollPauseHandle](-scroll-pause-handle/index.md) |
 | [ScrollPauseHandleImpl](-scroll-pause-handle-impl/index.md) | [androidJvm]<br>class [ScrollPauseHandleImpl](-scroll-pause-handle-impl/index.md)(carouselState: [CarouselState](../-carousel-state/index.md)) : [CarouselDefaults.ScrollPauseHandle](-scroll-pause-handle/index.md) |
 
+## Properties
+
+| Name | Summary |
+|---|---|
+| [contentTransform](content-transform.md) | [androidJvm]<br>@get:[Composable](https://developer.android.com/reference/kotlin/androidx/compose/runtime/Composable.html)<br>val [contentTransform](content-transform.md): [ContentTransform](https://developer.android.com/reference/kotlin/androidx/compose/animation/ContentTransform.html) |
+| [TimeToDisplayItemMillis](-time-to-display-item-millis.md) | [androidJvm]<br>const val [TimeToDisplayItemMillis](-time-to-display-item-millis.md): [Long](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html) = 5000 |
+
 ## Functions
 
 | Name | Summary |
@@ -25,10 +32,3 @@ object [CarouselDefaults](index.md)
 | [onAnimationCompletion](on-animation-completion.md) | [androidJvm]<br>suspend fun [AnimatedVisibilityScope](https://developer.android.com/reference/kotlin/androidx/compose/animation/AnimatedVisibilityScope.html).[onAnimationCompletion](on-animation-completion.md)(action: suspend () -&gt; [Unit](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html)) |
 | [shouldPerformAutoScroll](should-perform-auto-scroll.md) | [androidJvm]<br>fun [shouldPerformAutoScroll](should-perform-auto-scroll.md)(focusState: [FocusState](https://developer.android.com/reference/kotlin/androidx/compose/ui/focus/FocusState.html)?, accessibilityManager: [AccessibilityManager](https://developer.android.com/reference/kotlin/android/view/accessibility/AccessibilityManager.html)): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
 | [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238)(): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-
-## Properties
-
-| Name | Summary |
-|---|---|
-| [contentTransform](content-transform.md) | [androidJvm]<br>@get:[Composable](https://developer.android.com/reference/kotlin/androidx/compose/runtime/Composable.html)<br>val [contentTransform](content-transform.md): [ContentTransform](https://developer.android.com/reference/kotlin/androidx/compose/animation/ContentTransform.html) |
-| [TimeToDisplayItemMillis](-time-to-display-item-millis.md) | [androidJvm]<br>const val [TimeToDisplayItemMillis](-time-to-display-item-millis.md): [Long](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html) = 5000 |

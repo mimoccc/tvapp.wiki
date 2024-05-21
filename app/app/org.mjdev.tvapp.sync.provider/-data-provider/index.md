@@ -17,6 +17,13 @@ class [DataProvider](index.md) : [ContentProvider](https://developer.android.com
 |---|---|
 | [Companion](-companion/index.md) | [androidJvm]<br>object [Companion](-companion/index.md) |
 
+## Properties
+
+| Name | Summary |
+|---|---|
+| [dao](dao.md) | [androidJvm]<br>@Inject<br>lateinit var [dao](dao.md): [DAO](../../org.mjdev.tvapp.database/-d-a-o/index.md) |
+| [moshi](moshi.md) | [androidJvm]<br>@Inject<br>lateinit var [moshi](moshi.md): Moshi |
+
 ## Functions
 
 | Name | Summary |
@@ -60,10 +67,3 @@ class [DataProvider](index.md) : [ContentProvider](https://developer.android.com
 | [toString](../../org.mjdev.tvapp.widget/-refresh-action/index.md#1616463040%2FFunctions%2F-912451524) | [androidJvm]<br>open fun [toString](../../org.mjdev.tvapp.widget/-refresh-action/index.md#1616463040%2FFunctions%2F-912451524)(): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
 | [uncanonicalize](index.md#893497436%2FFunctions%2F-912451524) | [androidJvm]<br>open fun [uncanonicalize](index.md#893497436%2FFunctions%2F-912451524)(p0: [Uri](https://developer.android.com/reference/kotlin/android/net/Uri.html)): [Uri](https://developer.android.com/reference/kotlin/android/net/Uri.html)? |
 | [update](index.md#1860212242%2FFunctions%2F-912451524) | [androidJvm]<br>open fun [update](index.md#1860212242%2FFunctions%2F-912451524)(p0: [Uri](https://developer.android.com/reference/kotlin/android/net/Uri.html), p1: [ContentValues](https://developer.android.com/reference/kotlin/android/content/ContentValues.html)?, p2: [Bundle](https://developer.android.com/reference/kotlin/android/os/Bundle.html)?): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html)<br>open override fun [update](update.md)(uri: [Uri](https://developer.android.com/reference/kotlin/android/net/Uri.html), values: [ContentValues](https://developer.android.com/reference/kotlin/android/content/ContentValues.html)?, selection: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)?, selectionArgs: [Array](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-array/index.html)&lt;out [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)&gt;?): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) |
-
-## Properties
-
-| Name | Summary |
-|---|---|
-| [dao](dao.md) | [androidJvm]<br>@Inject<br>lateinit var [dao](dao.md): [DAO](../../org.mjdev.tvapp.database/-d-a-o/index.md) |
-| [moshi](moshi.md) | [androidJvm]<br>@Inject<br>lateinit var [moshi](moshi.md): Moshi |

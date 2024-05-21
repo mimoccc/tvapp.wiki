@@ -13,6 +13,29 @@ data class [User](index.md)(@Json(name = &quot;id&quot;)val id: [Long](https://k
 |---|---|
 | [User](-user.md) | [androidJvm]<br>constructor(@Json(name = &quot;id&quot;)id: [Long](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html) = 0, @Json(name = &quot;node_id&quot;)nodeId: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;login&quot;)login: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;avatar_url&quot;)avatarUrl: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;gravatar_id&quot;)gravatarId: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;url&quot;)url: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;html_url&quot;)htmlUrl: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;followers_url&quot;)followersUrl: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;following_url&quot;)followingUrl: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;gists_url&quot;)gistsUrl: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;starred_url&quot;)starredUrl: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;subscriptions_url&quot;)subscriptionsUrl: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;organizations_url&quot;)organizationsUrl: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;repos_url&quot;)reposUrl: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;events_url&quot;)eventsUrl: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;received_events_url&quot;)receivedEventsUrl: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;type&quot;)type: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;site_admin&quot;)siteAdmin: [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) = false) |
 
+## Properties
+
+| Name | Summary |
+|---|---|
+| [avatarUrl](avatar-url.md) | [androidJvm]<br>val [avatarUrl](avatar-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [eventsUrl](events-url.md) | [androidJvm]<br>val [eventsUrl](events-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [followersUrl](followers-url.md) | [androidJvm]<br>val [followersUrl](followers-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [followingUrl](following-url.md) | [androidJvm]<br>val [followingUrl](following-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [gistsUrl](gists-url.md) | [androidJvm]<br>val [gistsUrl](gists-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [gravatarId](gravatar-id.md) | [androidJvm]<br>val [gravatarId](gravatar-id.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [htmlUrl](html-url.md) | [androidJvm]<br>val [htmlUrl](html-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [id](id.md) | [androidJvm]<br>val [id](id.md): [Long](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html) = 0 |
+| [login](login.md) | [androidJvm]<br>val [login](login.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [nodeId](node-id.md) | [androidJvm]<br>val [nodeId](node-id.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [organizationsUrl](organizations-url.md) | [androidJvm]<br>val [organizationsUrl](organizations-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [receivedEventsUrl](received-events-url.md) | [androidJvm]<br>val [receivedEventsUrl](received-events-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [reposUrl](repos-url.md) | [androidJvm]<br>val [reposUrl](repos-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [siteAdmin](site-admin.md) | [androidJvm]<br>val [siteAdmin](site-admin.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) = false |
+| [starredUrl](starred-url.md) | [androidJvm]<br>val [starredUrl](starred-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [subscriptionsUrl](subscriptions-url.md) | [androidJvm]<br>val [subscriptionsUrl](subscriptions-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [type](type.md) | [androidJvm]<br>val [type](type.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [url](url.md) | [androidJvm]<br>val [url](url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+
 ## Functions
 
 | Name | Summary |
@@ -39,26 +62,3 @@ data class [User](index.md)(@Json(name = &quot;id&quot;)val id: [Long](https://k
 | [equals](equals.md) | [androidJvm]<br>open operator override fun [equals](equals.md)(other: [Any](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-any/index.html)?): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
 | [hashCode](hash-code.md) | [androidJvm]<br>open override fun [hashCode](hash-code.md)(): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) |
 | [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238) | [androidJvm]<br>open override fun [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238)(): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-
-## Properties
-
-| Name | Summary |
-|---|---|
-| [avatarUrl](avatar-url.md) | [androidJvm]<br>val [avatarUrl](avatar-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [eventsUrl](events-url.md) | [androidJvm]<br>val [eventsUrl](events-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [followersUrl](followers-url.md) | [androidJvm]<br>val [followersUrl](followers-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [followingUrl](following-url.md) | [androidJvm]<br>val [followingUrl](following-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [gistsUrl](gists-url.md) | [androidJvm]<br>val [gistsUrl](gists-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [gravatarId](gravatar-id.md) | [androidJvm]<br>val [gravatarId](gravatar-id.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [htmlUrl](html-url.md) | [androidJvm]<br>val [htmlUrl](html-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [id](id.md) | [androidJvm]<br>val [id](id.md): [Long](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html) = 0 |
-| [login](login.md) | [androidJvm]<br>val [login](login.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [nodeId](node-id.md) | [androidJvm]<br>val [nodeId](node-id.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [organizationsUrl](organizations-url.md) | [androidJvm]<br>val [organizationsUrl](organizations-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [receivedEventsUrl](received-events-url.md) | [androidJvm]<br>val [receivedEventsUrl](received-events-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [reposUrl](repos-url.md) | [androidJvm]<br>val [reposUrl](repos-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [siteAdmin](site-admin.md) | [androidJvm]<br>val [siteAdmin](site-admin.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) = false |
-| [starredUrl](starred-url.md) | [androidJvm]<br>val [starredUrl](starred-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [subscriptionsUrl](subscriptions-url.md) | [androidJvm]<br>val [subscriptionsUrl](subscriptions-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [type](type.md) | [androidJvm]<br>val [type](type.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [url](url.md) | [androidJvm]<br>val [url](url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |

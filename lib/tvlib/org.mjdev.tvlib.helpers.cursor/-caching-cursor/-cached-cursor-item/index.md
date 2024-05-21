@@ -11,6 +11,14 @@ data class [CachedCursorItem](index.md)&lt;[CT](index.md)&gt;(val idx: [Int](htt
 |---|---|
 | [CachedCursorItem](-cached-cursor-item.md) | [androidJvm]<br>constructor(idx: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html), cached: [Long](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html), data: [CT](index.md)?) |
 
+## Properties
+
+| Name | Summary |
+|---|---|
+| [cached](cached.md) | [androidJvm]<br>val [cached](cached.md): [Long](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html) |
+| [data](data.md) | [androidJvm]<br>val [data](data.md): [CT](index.md)? |
+| [idx](idx.md) | [androidJvm]<br>val [idx](idx.md): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) |
+
 ## Functions
 
 | Name | Summary |
@@ -22,11 +30,3 @@ data class [CachedCursorItem](index.md)&lt;[CT](index.md)&gt;(val idx: [Int](htt
 | [equals](../../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#585090901%2FFunctions%2F-1596939238) | [androidJvm]<br>open operator override fun [equals](../../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#585090901%2FFunctions%2F-1596939238)(other: [Any](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-any/index.html)?): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
 | [hashCode](../../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1794629105%2FFunctions%2F-1596939238) | [androidJvm]<br>open override fun [hashCode](../../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1794629105%2FFunctions%2F-1596939238)(): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) |
 | [toString](../../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238) | [androidJvm]<br>open override fun [toString](../../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238)(): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-
-## Properties
-
-| Name | Summary |
-|---|---|
-| [cached](cached.md) | [androidJvm]<br>val [cached](cached.md): [Long](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html) |
-| [data](data.md) | [androidJvm]<br>val [data](data.md): [CT](index.md)? |
-| [idx](idx.md) | [androidJvm]<br>val [idx](idx.md): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) |

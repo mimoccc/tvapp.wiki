@@ -3,7 +3,7 @@
 # ImageBrush
 
 [androidJvm]\
-interface [ImageBrush](index.md)
+sealed interface [ImageBrush](index.md)
 
 ## Types
 

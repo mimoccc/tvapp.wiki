@@ -13,6 +13,31 @@ data class [Release](index.md)(@Json(name = &quot;id&quot;)val id: [Long](https:
 |---|---|
 | [Release](-release.md) | [androidJvm]<br>constructor(@Json(name = &quot;id&quot;)id: [Long](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html) = 0, @Json(name = &quot;url&quot;)url: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;assets_url&quot;)assetsUrl: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;upload_url&quot;)uploadUrl: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;html_url&quot;)htmlUrl: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;author&quot;)author: [User](../-user/index.md) = User(), @Json(name = &quot;node_id&quot;)nodeId: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;tag_name&quot;)tagName: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;target_commitish&quot;)targetCommitish: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;name&quot;)name: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;draft&quot;)draft: [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) = false, @Json(name = &quot;prerelease&quot;)preRelease: [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) = false, @Json(name = &quot;created_at&quot;)createdAt: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;published_at&quot;)publishedAt: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;assets&quot;)assets: [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[Asset](../-asset/index.md)&gt; = listOf(), @Json(name = &quot;tarball_url&quot;)tarUrl: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;, @Json(name = &quot;zipball_url&quot;)zipUrl: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) = &quot;&quot;) |
 
+## Properties
+
+| Name | Summary |
+|---|---|
+| [apkAsset](apk-asset.md) | [androidJvm]<br>val [apkAsset](apk-asset.md): [Asset](../-asset/index.md)? |
+| [assets](assets.md) | [androidJvm]<br>val [assets](assets.md): [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[Asset](../-asset/index.md)&gt; |
+| [assetsUrl](assets-url.md) | [androidJvm]<br>val [assetsUrl](assets-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [author](author.md) | [androidJvm]<br>val [author](author.md): [User](../-user/index.md) |
+| [createdAt](created-at.md) | [androidJvm]<br>val [createdAt](created-at.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [draft](draft.md) | [androidJvm]<br>val [draft](draft.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) = false |
+| [hasAPK](has-a-p-k.md) | [androidJvm]<br>val [hasAPK](has-a-p-k.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
+| [hasAssets](has-assets.md) | [androidJvm]<br>val [hasAssets](has-assets.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
+| [htmlUrl](html-url.md) | [androidJvm]<br>val [htmlUrl](html-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [id](id.md) | [androidJvm]<br>val [id](id.md): [Long](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html) = 0 |
+| [name](name.md) | [androidJvm]<br>val [name](name.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [nodeId](node-id.md) | [androidJvm]<br>val [nodeId](node-id.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [preRelease](pre-release.md) | [androidJvm]<br>val [preRelease](pre-release.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) = false |
+| [publishedAt](published-at.md) | [androidJvm]<br>val [publishedAt](published-at.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [tagName](tag-name.md) | [androidJvm]<br>val [tagName](tag-name.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [targetCommitish](target-commitish.md) | [androidJvm]<br>val [targetCommitish](target-commitish.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [tarUrl](tar-url.md) | [androidJvm]<br>val [tarUrl](tar-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [uploadUrl](upload-url.md) | [androidJvm]<br>val [uploadUrl](upload-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [url](url.md) | [androidJvm]<br>val [url](url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [zipUrl](zip-url.md) | [androidJvm]<br>val [zipUrl](zip-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+
 ## Functions
 
 | Name | Summary |
@@ -38,28 +63,3 @@ data class [Release](index.md)(@Json(name = &quot;id&quot;)val id: [Long](https:
 | [equals](equals.md) | [androidJvm]<br>open operator override fun [equals](equals.md)(other: [Any](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-any/index.html)?): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
 | [hashCode](hash-code.md) | [androidJvm]<br>open override fun [hashCode](hash-code.md)(): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) |
 | [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238) | [androidJvm]<br>open override fun [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238)(): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-
-## Properties
-
-| Name | Summary |
-|---|---|
-| [apkAsset](apk-asset.md) | [androidJvm]<br>val [apkAsset](apk-asset.md): [Asset](../-asset/index.md)? |
-| [assets](assets.md) | [androidJvm]<br>val [assets](assets.md): [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[Asset](../-asset/index.md)&gt; |
-| [assetsUrl](assets-url.md) | [androidJvm]<br>val [assetsUrl](assets-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [author](author.md) | [androidJvm]<br>val [author](author.md): [User](../-user/index.md) |
-| [createdAt](created-at.md) | [androidJvm]<br>val [createdAt](created-at.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [draft](draft.md) | [androidJvm]<br>val [draft](draft.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) = false |
-| [hasAPK](has-a-p-k.md) | [androidJvm]<br>val [hasAPK](has-a-p-k.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
-| [hasAssets](has-assets.md) | [androidJvm]<br>val [hasAssets](has-assets.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
-| [htmlUrl](html-url.md) | [androidJvm]<br>val [htmlUrl](html-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [id](id.md) | [androidJvm]<br>val [id](id.md): [Long](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html) = 0 |
-| [name](name.md) | [androidJvm]<br>val [name](name.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [nodeId](node-id.md) | [androidJvm]<br>val [nodeId](node-id.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [preRelease](pre-release.md) | [androidJvm]<br>val [preRelease](pre-release.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) = false |
-| [publishedAt](published-at.md) | [androidJvm]<br>val [publishedAt](published-at.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [tagName](tag-name.md) | [androidJvm]<br>val [tagName](tag-name.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [targetCommitish](target-commitish.md) | [androidJvm]<br>val [targetCommitish](target-commitish.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [tarUrl](tar-url.md) | [androidJvm]<br>val [tarUrl](tar-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [uploadUrl](upload-url.md) | [androidJvm]<br>val [uploadUrl](upload-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [url](url.md) | [androidJvm]<br>val [url](url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [zipUrl](zip-url.md) | [androidJvm]<br>val [zipUrl](zip-url.md): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |

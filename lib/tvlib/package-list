@@ -77,6 +77,7 @@ $dokka.location:org.mjdev.tvlib.assets/AssetType.Companion/fromFileExt/#kotlin.S
 $dokka.location:org.mjdev.tvlib.assets/AssetType.DIRECTORY///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}tvlib/org.mjdev.tvlib.assets/-asset-type/-d-i-r-e-c-t-o-r-y/index.md
 $dokka.location:org.mjdev.tvlib.assets/AssetType.UNKNOWN///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}tvlib/org.mjdev.tvlib.assets/-asset-type/-u-n-k-n-o-w-n/index.md
 $dokka.location:org.mjdev.tvlib.assets/AssetType///PointingToDeclaration/tvlib/org.mjdev.tvlib.assets/-asset-type/index.md
+$dokka.location:org.mjdev.tvlib.assets/AssetType/entries/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.assets/-asset-type/entries.md
 $dokka.location:org.mjdev.tvlib.assets/AssetType/fileExt/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.assets/-asset-type/file-ext.md
 $dokka.location:org.mjdev.tvlib.assets/AssetType/parserClass/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.assets/-asset-type/parser-class.md
 $dokka.location:org.mjdev.tvlib.assets/AssetType/valueOf/#kotlin.String/PointingToDeclaration/tvlib/org.mjdev.tvlib.assets/-asset-type/value-of.md
@@ -400,6 +401,7 @@ $dokka.location:org.mjdev.tvlib.extensions/AnimExt/FadeIn/#/PointingToDeclaratio
 $dokka.location:org.mjdev.tvlib.extensions/AnimExt/FadeOut/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.extensions/-anim-ext/-fade-out.md
 $dokka.location:org.mjdev.tvlib.extensions/AnimExt/SlideInVertically/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.extensions/-anim-ext/-slide-in-vertically.md
 $dokka.location:org.mjdev.tvlib.extensions/AnimExt/SlideOutVertically/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.extensions/-anim-ext/-slide-out-vertically.md
+$dokka.location:org.mjdev.tvlib.extensions/AnimType///PointingToDeclaration/tvlib/org.mjdev.tvlib.extensions/-anim-type/index.md
 $dokka.location:org.mjdev.tvlib.extensions/ApiResponseExt///PointingToDeclaration/tvlib/org.mjdev.tvlib.extensions/-api-response-ext/index.md
 $dokka.location:org.mjdev.tvlib.extensions/ApiResponseExt/runSafe/#kotlin.coroutines.SuspendFunction0[TypeParam(bounds=[kotlin.Any?])]/PointingToDeclaration/tvlib/org.mjdev.tvlib.extensions/-api-response-ext/run-safe.md
 $dokka.location:org.mjdev.tvlib.extensions/ApiResponseExt/safeFlow/com.skydoves.sandwich.ApiResponse[TypeParam(bounds=[kotlin.Any?])]#kotlin.Function1[java.lang.Exception,kotlin.Unit]#kotlin.Function1[com.skydoves.sandwich.ApiResponse.Failure.Error,kotlin.Unit]/PointingToDeclaration/tvlib/org.mjdev.tvlib.extensions/-api-response-ext/safe-flow.md
@@ -704,6 +706,7 @@ $dokka.location:org.mjdev.tvlib.helpers.brush/GradientAngle.CW315///PointingToDe
 $dokka.location:org.mjdev.tvlib.helpers.brush/GradientAngle.CW45///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}tvlib/org.mjdev.tvlib.helpers.brush/-gradient-angle/-c-w45/index.md
 $dokka.location:org.mjdev.tvlib.helpers.brush/GradientAngle.CW90///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}tvlib/org.mjdev.tvlib.helpers.brush/-gradient-angle/-c-w90/index.md
 $dokka.location:org.mjdev.tvlib.helpers.brush/GradientAngle///PointingToDeclaration/tvlib/org.mjdev.tvlib.helpers.brush/-gradient-angle/index.md
+$dokka.location:org.mjdev.tvlib.helpers.brush/GradientAngle/entries/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.helpers.brush/-gradient-angle/entries.md
 $dokka.location:org.mjdev.tvlib.helpers.brush/GradientAngle/valueOf/#kotlin.String/PointingToDeclaration/tvlib/org.mjdev.tvlib.helpers.brush/-gradient-angle/value-of.md
 $dokka.location:org.mjdev.tvlib.helpers.brush/GradientAngle/values/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.helpers.brush/-gradient-angle/values.md
 $dokka.location:org.mjdev.tvlib.helpers.brush/GradientOffset///PointingToDeclaration/tvlib/org.mjdev.tvlib.helpers.brush/-gradient-offset/index.md
@@ -834,6 +837,7 @@ $dokka.location:org.mjdev.tvlib.helpers.http/CacheType.Companion/KEY_CACHE/#/Poi
 $dokka.location:org.mjdev.tvlib.helpers.http/CacheType.FORCE///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}tvlib/org.mjdev.tvlib.helpers.http/-cache-type/-f-o-r-c-e/index.md
 $dokka.location:org.mjdev.tvlib.helpers.http/CacheType.NORMAL///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}tvlib/org.mjdev.tvlib.helpers.http/-cache-type/-n-o-r-m-a-l/index.md
 $dokka.location:org.mjdev.tvlib.helpers.http/CacheType///PointingToDeclaration/tvlib/org.mjdev.tvlib.helpers.http/-cache-type/index.md
+$dokka.location:org.mjdev.tvlib.helpers.http/CacheType/entries/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.helpers.http/-cache-type/entries.md
 $dokka.location:org.mjdev.tvlib.helpers.http/CacheType/valueOf/#kotlin.String/PointingToDeclaration/tvlib/org.mjdev.tvlib.helpers.http/-cache-type/value-of.md
 $dokka.location:org.mjdev.tvlib.helpers.http/CacheType/values/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.helpers.http/-cache-type/values.md
 $dokka.location:org.mjdev.tvlib.helpers.http/ErrorInterceptor.BaseResponse///PointingToDeclaration/tvlib/org.mjdev.tvlib.helpers.http/-error-interceptor/-base-response/index.md
@@ -870,6 +874,7 @@ $dokka.location:org.mjdev.tvlib.helpers.media/ItemType.Photo///PointingToDeclara
 $dokka.location:org.mjdev.tvlib.helpers.media/ItemType.Undefined///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}tvlib/org.mjdev.tvlib.helpers.media/-item-type/-undefined/index.md
 $dokka.location:org.mjdev.tvlib.helpers.media/ItemType.Video///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}tvlib/org.mjdev.tvlib.helpers.media/-item-type/-video/index.md
 $dokka.location:org.mjdev.tvlib.helpers.media/ItemType///PointingToDeclaration/tvlib/org.mjdev.tvlib.helpers.media/-item-type/index.md
+$dokka.location:org.mjdev.tvlib.helpers.media/ItemType/entries/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.helpers.media/-item-type/entries.md
 $dokka.location:org.mjdev.tvlib.helpers.media/ItemType/valueOf/#kotlin.String/PointingToDeclaration/tvlib/org.mjdev.tvlib.helpers.media/-item-type/value-of.md
 $dokka.location:org.mjdev.tvlib.helpers.media/ItemType/values/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.helpers.media/-item-type/values.md
 $dokka.location:org.mjdev.tvlib.helpers.media/MetadataRetriever.Companion///PointingToDeclaration/tvlib/org.mjdev.tvlib.helpers.media/-metadata-retriever/-companion/index.md
@@ -971,6 +976,7 @@ $dokka.location:org.mjdev.tvlib.navigation/MenuItem.Gravity.Bottom///PointingToD
 $dokka.location:org.mjdev.tvlib.navigation/MenuItem.Gravity.Center///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}tvlib/org.mjdev.tvlib.navigation/-menu-item/-gravity/-center/index.md
 $dokka.location:org.mjdev.tvlib.navigation/MenuItem.Gravity.Top///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}tvlib/org.mjdev.tvlib.navigation/-menu-item/-gravity/-top/index.md
 $dokka.location:org.mjdev.tvlib.navigation/MenuItem.Gravity///PointingToDeclaration/tvlib/org.mjdev.tvlib.navigation/-menu-item/-gravity/index.md
+$dokka.location:org.mjdev.tvlib.navigation/MenuItem.Gravity/entries/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.navigation/-menu-item/-gravity/entries.md
 $dokka.location:org.mjdev.tvlib.navigation/MenuItem.Gravity/valueOf/#kotlin.String/PointingToDeclaration/tvlib/org.mjdev.tvlib.navigation/-menu-item/-gravity/value-of.md
 $dokka.location:org.mjdev.tvlib.navigation/MenuItem.Gravity/values/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.navigation/-menu-item/-gravity/values.md
 $dokka.location:org.mjdev.tvlib.navigation/MenuItem///PointingToDeclaration/tvlib/org.mjdev.tvlib.navigation/-menu-item/index.md
@@ -1157,6 +1163,7 @@ $dokka.location:org.mjdev.tvlib.ui.components.button//NO_SCALE/androidx.tv.mater
 $dokka.location:org.mjdev.tvlib.ui.components.button//ShareButton/#androidx.compose.ui.Modifier#kotlin.String#org.mjdev.tvlib.ui.components.button.MimeType/PointingToDeclaration/tvlib/org.mjdev.tvlib.ui.components.button/-share-button.md
 $dokka.location:org.mjdev.tvlib.ui.components.button/MimeType.PlainText///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}tvlib/org.mjdev.tvlib.ui.components.button/-mime-type/-plain-text/index.md
 $dokka.location:org.mjdev.tvlib.ui.components.button/MimeType///PointingToDeclaration/tvlib/org.mjdev.tvlib.ui.components.button/-mime-type/index.md
+$dokka.location:org.mjdev.tvlib.ui.components.button/MimeType/entries/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.ui.components.button/-mime-type/entries.md
 $dokka.location:org.mjdev.tvlib.ui.components.button/MimeType/mime/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.ui.components.button/-mime-type/mime.md
 $dokka.location:org.mjdev.tvlib.ui.components.button/MimeType/valueOf/#kotlin.String/PointingToDeclaration/tvlib/org.mjdev.tvlib.ui.components.button/-mime-type/value-of.md
 $dokka.location:org.mjdev.tvlib.ui.components.button/MimeType/values/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.ui.components.button/-mime-type/values.md
@@ -1807,6 +1814,7 @@ $dokka.location:org.mjdev.tvlib.ui.toolkit.shadow/SpotLight.TOP///PointingToDecl
 $dokka.location:org.mjdev.tvlib.ui.toolkit.shadow/SpotLight.TOP_LEFT///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}tvlib/org.mjdev.tvlib.ui.toolkit.shadow/-spot-light/-t-o-p_-l-e-f-t/index.md
 $dokka.location:org.mjdev.tvlib.ui.toolkit.shadow/SpotLight.TOP_RIGHT///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}tvlib/org.mjdev.tvlib.ui.toolkit.shadow/-spot-light/-t-o-p_-r-i-g-h-t/index.md
 $dokka.location:org.mjdev.tvlib.ui.toolkit.shadow/SpotLight///PointingToDeclaration/tvlib/org.mjdev.tvlib.ui.toolkit.shadow/-spot-light/index.md
+$dokka.location:org.mjdev.tvlib.ui.toolkit.shadow/SpotLight/entries/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.ui.toolkit.shadow/-spot-light/entries.md
 $dokka.location:org.mjdev.tvlib.ui.toolkit.shadow/SpotLight/mirror/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.ui.toolkit.shadow/-spot-light/mirror.md
 $dokka.location:org.mjdev.tvlib.ui.toolkit.shadow/SpotLight/valueOf/#kotlin.String/PointingToDeclaration/tvlib/org.mjdev.tvlib.ui.toolkit.shadow/-spot-light/value-of.md
 $dokka.location:org.mjdev.tvlib.ui.toolkit.shadow/SpotLight/values/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.ui.toolkit.shadow/-spot-light/values.md
@@ -1824,6 +1832,7 @@ $dokka.location:org.mjdev.tvlib.ui.toolkit.snackbar/SnackbarDuration.Indefinite/
 $dokka.location:org.mjdev.tvlib.ui.toolkit.snackbar/SnackbarDuration.Long///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}tvlib/org.mjdev.tvlib.ui.toolkit.snackbar/-snackbar-duration/-long/index.md
 $dokka.location:org.mjdev.tvlib.ui.toolkit.snackbar/SnackbarDuration.Short///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}tvlib/org.mjdev.tvlib.ui.toolkit.snackbar/-snackbar-duration/-short/index.md
 $dokka.location:org.mjdev.tvlib.ui.toolkit.snackbar/SnackbarDuration///PointingToDeclaration/tvlib/org.mjdev.tvlib.ui.toolkit.snackbar/-snackbar-duration/index.md
+$dokka.location:org.mjdev.tvlib.ui.toolkit.snackbar/SnackbarDuration/entries/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.ui.toolkit.snackbar/-snackbar-duration/entries.md
 $dokka.location:org.mjdev.tvlib.ui.toolkit.snackbar/SnackbarDuration/valueOf/#kotlin.String/PointingToDeclaration/tvlib/org.mjdev.tvlib.ui.toolkit.snackbar/-snackbar-duration/value-of.md
 $dokka.location:org.mjdev.tvlib.ui.toolkit.snackbar/SnackbarDuration/values/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.ui.toolkit.snackbar/-snackbar-duration/values.md
 $dokka.location:org.mjdev.tvlib.ui.toolkit.snackbar/SnackbarHostState///PointingToDeclaration/tvlib/org.mjdev.tvlib.ui.toolkit.snackbar/-snackbar-host-state/index.md
@@ -1833,6 +1842,7 @@ $dokka.location:org.mjdev.tvlib.ui.toolkit.snackbar/SnackbarHostState/showSnackb
 $dokka.location:org.mjdev.tvlib.ui.toolkit.snackbar/SnackbarResult.ActionPerformed///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}tvlib/org.mjdev.tvlib.ui.toolkit.snackbar/-snackbar-result/-action-performed/index.md
 $dokka.location:org.mjdev.tvlib.ui.toolkit.snackbar/SnackbarResult.Dismissed///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}tvlib/org.mjdev.tvlib.ui.toolkit.snackbar/-snackbar-result/-dismissed/index.md
 $dokka.location:org.mjdev.tvlib.ui.toolkit.snackbar/SnackbarResult///PointingToDeclaration/tvlib/org.mjdev.tvlib.ui.toolkit.snackbar/-snackbar-result/index.md
+$dokka.location:org.mjdev.tvlib.ui.toolkit.snackbar/SnackbarResult/entries/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.ui.toolkit.snackbar/-snackbar-result/entries.md
 $dokka.location:org.mjdev.tvlib.ui.toolkit.snackbar/SnackbarResult/valueOf/#kotlin.String/PointingToDeclaration/tvlib/org.mjdev.tvlib.ui.toolkit.snackbar/-snackbar-result/value-of.md
 $dokka.location:org.mjdev.tvlib.ui.toolkit.snackbar/SnackbarResult/values/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.ui.toolkit.snackbar/-snackbar-result/values.md
 $dokka.location:org.mjdev.tvlib.ui.toolkit////PointingToDeclaration/tvlib/org.mjdev.tvlib.ui.toolkit/index.md
@@ -2015,6 +2025,7 @@ $dokka.location:org.mjdev.tvlib.webscrapper.base/CustomWebView.IdentifierType.CL
 $dokka.location:org.mjdev.tvlib.webscrapper.base/CustomWebView.IdentifierType.NAME///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}tvlib/org.mjdev.tvlib.webscrapper.base/-custom-web-view/-identifier-type/-n-a-m-e/index.md
 $dokka.location:org.mjdev.tvlib.webscrapper.base/CustomWebView.IdentifierType.XPATH///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}tvlib/org.mjdev.tvlib.webscrapper.base/-custom-web-view/-identifier-type/-x-p-a-t-h/index.md
 $dokka.location:org.mjdev.tvlib.webscrapper.base/CustomWebView.IdentifierType///PointingToDeclaration/tvlib/org.mjdev.tvlib.webscrapper.base/-custom-web-view/-identifier-type/index.md
+$dokka.location:org.mjdev.tvlib.webscrapper.base/CustomWebView.IdentifierType/entries/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.webscrapper.base/-custom-web-view/-identifier-type/entries.md
 $dokka.location:org.mjdev.tvlib.webscrapper.base/CustomWebView.IdentifierType/valueOf/#kotlin.String/PointingToDeclaration/tvlib/org.mjdev.tvlib.webscrapper.base/-custom-web-view/-identifier-type/value-of.md
 $dokka.location:org.mjdev.tvlib.webscrapper.base/CustomWebView.IdentifierType/values/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.webscrapper.base/-custom-web-view/-identifier-type/values.md
 $dokka.location:org.mjdev.tvlib.webscrapper.base/CustomWebView.ScrapeTask///PointingToDeclaration/tvlib/org.mjdev.tvlib.webscrapper.base/-custom-web-view/-scrape-task/index.md
@@ -2084,6 +2095,7 @@ $dokka.location:org.mjdev.tvlib.webscrapper.base/ScrapeLink.Priority.Detail///Po
 $dokka.location:org.mjdev.tvlib.webscrapper.base/ScrapeLink.Priority.Preview///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}tvlib/org.mjdev.tvlib.webscrapper.base/-scrape-link/-priority/-preview/index.md
 $dokka.location:org.mjdev.tvlib.webscrapper.base/ScrapeLink.Priority.Video///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}tvlib/org.mjdev.tvlib.webscrapper.base/-scrape-link/-priority/-video/index.md
 $dokka.location:org.mjdev.tvlib.webscrapper.base/ScrapeLink.Priority///PointingToDeclaration/tvlib/org.mjdev.tvlib.webscrapper.base/-scrape-link/-priority/index.md
+$dokka.location:org.mjdev.tvlib.webscrapper.base/ScrapeLink.Priority/entries/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.webscrapper.base/-scrape-link/-priority/entries.md
 $dokka.location:org.mjdev.tvlib.webscrapper.base/ScrapeLink.Priority/priority/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.webscrapper.base/-scrape-link/-priority/priority.md
 $dokka.location:org.mjdev.tvlib.webscrapper.base/ScrapeLink.Priority/valueOf/#kotlin.String/PointingToDeclaration/tvlib/org.mjdev.tvlib.webscrapper.base/-scrape-link/-priority/value-of.md
 $dokka.location:org.mjdev.tvlib.webscrapper.base/ScrapeLink.Priority/values/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.webscrapper.base/-scrape-link/-priority/values.md
@@ -2260,6 +2272,7 @@ $dokka.location:org.mjdev.tvlib.webscrapper.select//html/kotlin.collections.List
 $dokka.location:org.mjdev.tvlib.webscrapper.select//isNotPresent/kotlin.collections.List[org.mjdev.tvlib.webscrapper.select.DocElement]#/PointingToDeclaration/tvlib/org.mjdev.tvlib.webscrapper.select/is-not-present.md
 $dokka.location:org.mjdev.tvlib.webscrapper.select//isPresent/kotlin.collections.List[org.mjdev.tvlib.webscrapper.select.DocElement]#/PointingToDeclaration/tvlib/org.mjdev.tvlib.webscrapper.select/is-present.md
 $dokka.location:org.mjdev.tvlib.webscrapper.select//text/kotlin.collections.List[org.mjdev.tvlib.webscrapper.select.DocElement]#/PointingToDeclaration/tvlib/org.mjdev.tvlib.webscrapper.select/text.md
+$dokka.location:org.mjdev.tvlib.webscrapper.select/CssClassName///PointingToDeclaration/tvlib/org.mjdev.tvlib.webscrapper.select/-css-class-name/index.md
 $dokka.location:org.mjdev.tvlib.webscrapper.select/CssSelectable///PointingToDeclaration/tvlib/org.mjdev.tvlib.webscrapper.select/-css-selectable/index.md
 $dokka.location:org.mjdev.tvlib.webscrapper.select/CssSelectable/CssSelectable/#/PointingToDeclaration/tvlib/org.mjdev.tvlib.webscrapper.select/-css-selectable/-css-selectable.md
 $dokka.location:org.mjdev.tvlib.webscrapper.select/CssSelectable/findAll/#kotlin.String#kotlin.Function1[kotlin.collections.List[org.mjdev.tvlib.webscrapper.select.DocElement],TypeParam(bounds=[kotlin.Any?])]/PointingToDeclaration/tvlib/org.mjdev.tvlib.webscrapper.select/-css-selectable/find-all.md

@@ -19,6 +19,13 @@ Custom drawable that inflate view to itself Used for loading image error customi
 |---|---|
 | [Companion](-companion/index.md) | [androidJvm]<br>object [Companion](-companion/index.md) |
 
+## Properties
+
+| Name | Summary |
+|---|---|
+| [context](context.md) | [androidJvm]<br>val [context](context.md): [Context](https://developer.android.com/reference/kotlin/android/content/Context.html)<br>Context |
+| [resId](res-id.md) | [androidJvm]<br>val [resId](res-id.md): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html)<br>Int |
+
 ## Functions
 
 | Name | Summary |
@@ -64,7 +71,7 @@ Custom drawable that inflate view to itself Used for loading image error customi
 | [jumpToCurrentState](../../org.mjdev.tvlib.glide.sources.qrcode/-barcode-drawable/index.md#291216280%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [jumpToCurrentState](../../org.mjdev.tvlib.glide.sources.qrcode/-barcode-drawable/index.md#291216280%2FFunctions%2F-1596939238)() |
 | [mutate](../../org.mjdev.tvlib.glide.sources.qrcode/-barcode-drawable/index.md#1296536179%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [mutate](../../org.mjdev.tvlib.glide.sources.qrcode/-barcode-drawable/index.md#1296536179%2FFunctions%2F-1596939238)(): [Drawable](https://developer.android.com/reference/kotlin/android/graphics/drawable/Drawable.html) |
 | [onLayoutDirectionChanged](../../org.mjdev.tvlib.glide.sources.qrcode/-barcode-drawable/index.md#-1832823975%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [onLayoutDirectionChanged](../../org.mjdev.tvlib.glide.sources.qrcode/-barcode-drawable/index.md#-1832823975%2FFunctions%2F-1596939238)(p0: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html)): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
-| [scheduleSelf](../../org.mjdev.tvlib.ui.drawable/-photo-drawable/index.md#-258370081%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [scheduleSelf](../../org.mjdev.tvlib.ui.drawable/-photo-drawable/index.md#-258370081%2FFunctions%2F-1596939238)(p0: [Runnable](https://developer.android.com/reference/kotlin/java/lang/Runnable.html), p1: [Long](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)) |
+| [scheduleSelf](../../org.mjdev.tvlib.ui.drawable/-photo-drawable/index.md#-258370081%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [scheduleSelf](../../org.mjdev.tvlib.ui.drawable/-photo-drawable/index.md#-258370081%2FFunctions%2F-1596939238)(p0: [Runnable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Runnable.html), p1: [Long](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-long/index.html)) |
 | [setAlpha](set-alpha.md) | [androidJvm]<br>open override fun [setAlpha](set-alpha.md)(alpha: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html)) |
 | [setAutoMirrored](../../org.mjdev.tvlib.glide.sources.qrcode/-barcode-drawable/index.md#1743487415%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [setAutoMirrored](../../org.mjdev.tvlib.glide.sources.qrcode/-barcode-drawable/index.md#1743487415%2FFunctions%2F-1596939238)(p0: [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html)) |
 | [setBounds](../../org.mjdev.tvlib.ui.drawable/-photo-drawable/index.md#-1807796912%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [setBounds](../../org.mjdev.tvlib.ui.drawable/-photo-drawable/index.md#-1807796912%2FFunctions%2F-1596939238)(p0: [Rect](https://developer.android.com/reference/kotlin/android/graphics/Rect.html))<br>open fun [setBounds](../../org.mjdev.tvlib.ui.drawable/-photo-drawable/index.md#1671533621%2FFunctions%2F-1596939238)(p0: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html), p1: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html), p2: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html), p3: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html)) |
@@ -84,11 +91,4 @@ Custom drawable that inflate view to itself Used for loading image error customi
 | [setTintMode](../../org.mjdev.tvlib.ui.drawable/-photo-drawable/index.md#1634855184%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [setTintMode](../../org.mjdev.tvlib.ui.drawable/-photo-drawable/index.md#1634855184%2FFunctions%2F-1596939238)(p0: [PorterDuff.Mode](https://developer.android.com/reference/kotlin/android/graphics/PorterDuff.Mode.html)?) |
 | [setVisible](../../org.mjdev.tvlib.glide.sources.qrcode/-barcode-drawable/index.md#-1503808266%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [setVisible](../../org.mjdev.tvlib.glide.sources.qrcode/-barcode-drawable/index.md#-1503808266%2FFunctions%2F-1596939238)(p0: [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html), p1: [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html)): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
 | [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238)(): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-| [unscheduleSelf](../../org.mjdev.tvlib.ui.drawable/-photo-drawable/index.md#-42786740%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [unscheduleSelf](../../org.mjdev.tvlib.ui.drawable/-photo-drawable/index.md#-42786740%2FFunctions%2F-1596939238)(p0: [Runnable](https://developer.android.com/reference/kotlin/java/lang/Runnable.html)) |
-
-## Properties
-
-| Name | Summary |
-|---|---|
-| [context](context.md) | [androidJvm]<br>val [context](context.md): [Context](https://developer.android.com/reference/kotlin/android/content/Context.html)<br>Context |
-| [resId](res-id.md) | [androidJvm]<br>val [resId](res-id.md): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html)<br>Int |
+| [unscheduleSelf](../../org.mjdev.tvlib.ui.drawable/-photo-drawable/index.md#-42786740%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [unscheduleSelf](../../org.mjdev.tvlib.ui.drawable/-photo-drawable/index.md#-42786740%2FFunctions%2F-1596939238)(p0: [Runnable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Runnable.html)) |

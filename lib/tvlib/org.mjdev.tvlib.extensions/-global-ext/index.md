@@ -5,6 +5,13 @@
 [androidJvm]\
 object [GlobalExt](index.md)
 
+## Properties
+
+| Name | Summary |
+|---|---|
+| [IO](-i-o.md) | [androidJvm]<br>val [IO](-i-o.md): CoroutineDispatcher |
+| [UI](-u-i.md) | [androidJvm]<br>val [UI](-u-i.md): MainCoroutineDispatcher |
+
 ## Functions
 
 | Name | Summary |
@@ -20,10 +27,3 @@ object [GlobalExt](index.md)
 | [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238)(): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
 | [with](with.md) | [androidJvm]<br>inline fun &lt;[T](with.md)&gt; [with](with.md)(receiver: [T](with.md), block: [T](with.md).() -&gt; [Unit](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html)): [T](with.md) |
 | [withScope](with-scope.md) | [androidJvm]<br>fun &lt;[T](with-scope.md)&gt; [withScope](with-scope.md)(scope: [T](with-scope.md), block: [T](with-scope.md).() -&gt; [Unit](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html)) |
-
-## Properties
-
-| Name | Summary |
-|---|---|
-| [IO](-i-o.md) | [androidJvm]<br>val [IO](-i-o.md): CoroutineDispatcher |
-| [UI](-u-i.md) | [androidJvm]<br>val [UI](-u-i.md): MainCoroutineDispatcher |

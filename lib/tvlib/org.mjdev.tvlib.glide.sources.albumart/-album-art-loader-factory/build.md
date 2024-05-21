@@ -3,4 +3,4 @@
 # build
 
 [androidJvm]\
-open override fun [build](build.md)(multiFactory: MultiModelLoaderFactory): ModelLoader&lt;[String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)?, [InputStream](https://developer.android.com/reference/kotlin/java/io/InputStream.html)?&gt;
+open override fun [build](build.md)(multiFactory: MultiModelLoaderFactory): ModelLoader&lt;[String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)?, [InputStream](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html)?&gt;

@@ -13,6 +13,12 @@ class [ExoPlayerImpl](index.md)(val context: [Context](https://developer.android
 |---|---|
 | [ExoPlayerImpl](-exo-player-impl.md) | [androidJvm]<br>constructor(context: [Context](https://developer.android.com/reference/kotlin/android/content/Context.html)) |
 
+## Properties
+
+| Name | Summary |
+|---|---|
+| [context](context.md) | [androidJvm]<br>open override val [context](context.md): [Context](https://developer.android.com/reference/kotlin/android/content/Context.html) |
+
 ## Functions
 
 | Name | Summary |
@@ -154,9 +160,3 @@ class [ExoPlayerImpl](index.md)(val context: [Context](https://developer.android
 | [setVolume](set-volume.md) | [androidJvm]<br>open override fun [setVolume](set-volume.md)(volume: [Float](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-float/index.html)) |
 | [stop](stop.md) | [androidJvm]<br>open override fun [stop](stop.md)() |
 | [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238)(): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-
-## Properties
-
-| Name | Summary |
-|---|---|
-| [context](context.md) | [androidJvm]<br>open override val [context](context.md): [Context](https://developer.android.com/reference/kotlin/android/content/Context.html) |

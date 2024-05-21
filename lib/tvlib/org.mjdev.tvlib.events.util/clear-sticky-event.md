@@ -3,6 +3,6 @@
 # clearStickyEvent
 
 [androidJvm]\
-inline fun &lt;[T](clear-sticky-event.md)&gt; [clearStickyEvent](clear-sticky-event.md)(event: [Class](https://developer.android.com/reference/kotlin/java/lang/Class.html)&lt;[T](clear-sticky-event.md)&gt;)
+inline fun &lt;[T](clear-sticky-event.md)&gt; [clearStickyEvent](clear-sticky-event.md)(event: [Class](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html)&lt;[T](clear-sticky-event.md)&gt;)
 
-inline fun &lt;[T](clear-sticky-event.md)&gt; [clearStickyEvent](clear-sticky-event.md)(scope: [ViewModelStoreOwner](https://developer.android.com/reference/kotlin/androidx/lifecycle/ViewModelStoreOwner.html), event: [Class](https://developer.android.com/reference/kotlin/java/lang/Class.html)&lt;[T](clear-sticky-event.md)&gt;)
+inline fun &lt;[T](clear-sticky-event.md)&gt; [clearStickyEvent](clear-sticky-event.md)(scope: [ViewModelStoreOwner](https://developer.android.com/reference/kotlin/androidx/lifecycle/ViewModelStoreOwner.html), event: [Class](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html)&lt;[T](clear-sticky-event.md)&gt;)

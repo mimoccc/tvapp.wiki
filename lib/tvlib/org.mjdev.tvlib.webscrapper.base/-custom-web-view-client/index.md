@@ -19,6 +19,13 @@ class [CustomWebViewClient](index.md)(loadImages: [Boolean](https://kotlinlang.o
 |---|---|
 | [EmptyWebResource](-empty-web-resource/index.md) | [androidJvm]<br>class [EmptyWebResource](-empty-web-resource/index.md) : [WebResourceResponse](https://developer.android.com/reference/kotlin/android/webkit/WebResourceResponse.html) |
 
+## Properties
+
+| Name | Summary |
+|---|---|
+| [resources](resources.md) | [androidJvm]<br>val [resources](resources.md): [MutableMap](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-mutable-map/index.html)&lt;[String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html), [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)&gt; |
+| [responses](responses.md) | [androidJvm]<br>val [responses](responses.md): [MutableList](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-mutable-list/index.html)&lt;Response&gt; |
+
 ## Functions
 
 | Name | Summary |
@@ -46,10 +53,3 @@ class [CustomWebViewClient](index.md)(loadImages: [Boolean](https://kotlinlang.o
 | [shouldOverrideKeyEvent](index.md#1841628860%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [shouldOverrideKeyEvent](index.md#1841628860%2FFunctions%2F-1596939238)(p0: [WebView](https://developer.android.com/reference/kotlin/android/webkit/WebView.html), p1: [KeyEvent](https://developer.android.com/reference/kotlin/android/view/KeyEvent.html)): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
 | [shouldOverrideUrlLoading](index.md#-1077272299%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [shouldOverrideUrlLoading](index.md#-1077272299%2FFunctions%2F-1596939238)(p0: [WebView](https://developer.android.com/reference/kotlin/android/webkit/WebView.html), p1: [WebResourceRequest](https://developer.android.com/reference/kotlin/android/webkit/WebResourceRequest.html)): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html)<br>open fun [~~shouldOverrideUrlLoading~~](index.md#-1319219631%2FFunctions%2F-1596939238)(p0: [WebView](https://developer.android.com/reference/kotlin/android/webkit/WebView.html), p1: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
 | [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238)(): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-
-## Properties
-
-| Name | Summary |
-|---|---|
-| [resources](resources.md) | [androidJvm]<br>val [resources](resources.md): [MutableMap](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-mutable-map/index.html)&lt;[String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html), [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)&gt; |
-| [responses](responses.md) | [androidJvm]<br>val [responses](responses.md): [MutableList](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-mutable-list/index.html)&lt;Response&gt; |

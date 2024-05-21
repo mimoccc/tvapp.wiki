@@ -9,7 +9,7 @@ Prepare loader
 
 #### Return
 
-ModelLoader
+ModelLoader<LayoutResId?, Drawable?>
 
 #### Parameters
 

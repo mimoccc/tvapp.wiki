@@ -3,4 +3,4 @@
 # PropertyJsonConverter
 
 [androidJvm]\
-constructor(cls: [Class](https://developer.android.com/reference/kotlin/java/lang/Class.html)&lt;[T](index.md)&gt;)
+constructor(cls: [Class](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html)&lt;[T](index.md)&gt;)

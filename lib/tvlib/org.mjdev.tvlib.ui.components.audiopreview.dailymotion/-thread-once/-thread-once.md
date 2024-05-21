@@ -3,4 +3,4 @@
 # ThreadOnce
 
 [androidJvm]\
-constructor(runnable: [Runnable](https://developer.android.com/reference/kotlin/java/lang/Runnable.html))
+constructor(runnable: [Runnable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Runnable.html))

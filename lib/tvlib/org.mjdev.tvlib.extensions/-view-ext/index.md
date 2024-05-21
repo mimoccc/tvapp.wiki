@@ -5,6 +5,13 @@
 [androidJvm]\
 object [ViewExt](index.md)
 
+## Properties
+
+| Name | Summary |
+|---|---|
+| [buttons](buttons.md) | [androidJvm]<br>val [PlayerView](https://developer.android.com/reference/kotlin/androidx/media3/ui/PlayerView.html).[buttons](buttons.md): [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[ImageButton](https://developer.android.com/reference/kotlin/android/widget/ImageButton.html)&gt; |
+| [controller](controller.md) | [androidJvm]<br>val [PlayerView](https://developer.android.com/reference/kotlin/androidx/media3/ui/PlayerView.html).[controller](controller.md): [PlayerControlView](https://developer.android.com/reference/kotlin/androidx/media3/ui/PlayerControlView.html)? |
+
 ## Functions
 
 | Name | Summary |
@@ -16,10 +23,3 @@ object [ViewExt](index.md)
 | [tintButton](tint-button.md) | [androidJvm]<br>fun [tintButton](tint-button.md)(button: [ImageButton](https://developer.android.com/reference/kotlin/android/widget/ImageButton.html), color: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html)) |
 | [tintButtonBackground](tint-button-background.md) | [androidJvm]<br>fun [tintButtonBackground](tint-button-background.md)(button: [ImageButton](https://developer.android.com/reference/kotlin/android/widget/ImageButton.html), color: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html)) |
 | [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238)(): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-
-## Properties
-
-| Name | Summary |
-|---|---|
-| [buttons](buttons.md) | [androidJvm]<br>val [PlayerView](https://developer.android.com/reference/kotlin/androidx/media3/ui/PlayerView.html).[buttons](buttons.md): [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[ImageButton](https://developer.android.com/reference/kotlin/android/widget/ImageButton.html)&gt; |
-| [controller](controller.md) | [androidJvm]<br>val [PlayerView](https://developer.android.com/reference/kotlin/androidx/media3/ui/PlayerView.html).[controller](controller.md): [PlayerControlView](https://developer.android.com/reference/kotlin/androidx/media3/ui/PlayerControlView.html)? |

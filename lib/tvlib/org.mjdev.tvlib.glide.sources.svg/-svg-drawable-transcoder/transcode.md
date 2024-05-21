@@ -9,7 +9,7 @@ Transcode data
 
 #### Return
 
-Resource
+Resource<PictureDrawable?>
 
 #### Parameters
 
@@ -17,5 +17,5 @@ androidJvm
 
 | | |
 |---|---|
-| toTranscode | Resource |
+| toTranscode | Resource<SVG?> |
 | options | Options |

@@ -13,6 +13,12 @@ class [SnackbarHostState](index.md)
 |---|---|
 | [SnackbarHostState](-snackbar-host-state.md) | [androidJvm]<br>constructor() |
 
+## Properties
+
+| Name | Summary |
+|---|---|
+| [currentSnackbarData](current-snackbar-data.md) | [androidJvm]<br>var [currentSnackbarData](current-snackbar-data.md): [Data](../-data/index.md)? |
+
 ## Functions
 
 | Name | Summary |
@@ -21,9 +27,3 @@ class [SnackbarHostState](index.md)
 | [hashCode](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1794629105%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [hashCode](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1794629105%2FFunctions%2F-1596939238)(): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) |
 | [showSnackbar](show-snackbar.md) | [androidJvm]<br>suspend fun [showSnackbar](show-snackbar.md)(msg: [CharSequence](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-char-sequence/index.html), action: [CharSequence](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-char-sequence/index.html)? = null, leading: [Any](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-any/index.html)? = null, accent: [Color](https://developer.android.com/reference/kotlin/androidx/compose/ui/graphics/Color.html) = Color.Unspecified, withDismissAction: [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) = false, duration: [SnackbarDuration](../-snackbar-duration/index.md) = if (action == null) SnackbarDuration.Short else SnackbarDuration.Indefinite): [SnackbarResult](../-snackbar-result/index.md) |
 | [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238)(): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-
-## Properties
-
-| Name | Summary |
-|---|---|
-| [currentSnackbarData](current-snackbar-data.md) | [androidJvm]<br>var [currentSnackbarData](current-snackbar-data.md): [Data](../-data/index.md)? |

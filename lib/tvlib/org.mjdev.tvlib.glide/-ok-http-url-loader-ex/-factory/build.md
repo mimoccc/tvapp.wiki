@@ -6,13 +6,13 @@
 
 @[Synchronized](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.jvm/-synchronized/index.html)
 
-open override fun [build](build.md)(multiFactory: MultiModelLoaderFactory): ModelLoader&lt;GlideUrl, [InputStream](https://developer.android.com/reference/kotlin/java/io/InputStream.html)&gt;
+open override fun [build](build.md)(multiFactory: MultiModelLoaderFactory): ModelLoader&lt;GlideUrl, [InputStream](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html)&gt;
 
 Prepare builder
 
 #### Return
 
-ModelLoader
+ModelLoader<GlideUrl, InputStream>
 
 #### Parameters
 

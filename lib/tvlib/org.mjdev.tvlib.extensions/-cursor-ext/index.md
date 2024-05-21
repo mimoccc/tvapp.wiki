@@ -5,6 +5,12 @@
 [androidJvm]\
 object [CursorExt](index.md)
 
+## Properties
+
+| Name | Summary |
+|---|---|
+| [isNotEmpty](is-not-empty.md) | [androidJvm]<br>val [Cursor](https://developer.android.com/reference/kotlin/android/database/Cursor.html).[isNotEmpty](is-not-empty.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
+
 ## Functions
 
 | Name | Summary |
@@ -15,9 +21,3 @@ object [CursorExt](index.md)
 | [getData](get-data.md) | [androidJvm]<br>fun [Cursor](https://developer.android.com/reference/kotlin/android/database/Cursor.html).[getData](get-data.md)(idx: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html)): [Any](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-any/index.html)? |
 | [hashCode](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1794629105%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [hashCode](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1794629105%2FFunctions%2F-1596939238)(): [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html) |
 | [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238) | [androidJvm]<br>open fun [toString](../../org.mjdev.tvlib.webscrapper.select/-element-not-found-exception/index.md#1616463040%2FFunctions%2F-1596939238)(): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
-
-## Properties
-
-| Name | Summary |
-|---|---|
-| [isNotEmpty](is-not-empty.md) | [androidJvm]<br>val [Cursor](https://developer.android.com/reference/kotlin/android/database/Cursor.html).[isNotEmpty](is-not-empty.md): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html) |
