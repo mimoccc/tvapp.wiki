@@ -16,7 +16,7 @@
 | [CursorExt](-cursor-ext/index.md) | [androidJvm]<br>object [CursorExt](-cursor-ext/index.md) |
 | [DrawableExt](-drawable-ext/index.md) | [androidJvm]<br>object [DrawableExt](-drawable-ext/index.md) |
 | [GlobalExt](-global-ext/index.md) | [androidJvm]<br>object [GlobalExt](-global-ext/index.md) |
-| [HiltExt](-hilt-ext/index.md) | [androidJvm]<br>object [HiltExt](-hilt-ext/index.md) |
+| [KodeinExt](-kodein-ext/index.md) | [androidJvm]<br>object [KodeinExt](-kodein-ext/index.md) |
 | [LifecycleExt](-lifecycle-ext/index.md) | [androidJvm]<br>object [LifecycleExt](-lifecycle-ext/index.md) |
 | [ListExt](-list-ext/index.md) | [androidJvm]<br>object [ListExt](-list-ext/index.md) |
 | [MediaItemExt](-media-item-ext/index.md) | [androidJvm]<br>object [MediaItemExt](-media-item-ext/index.md) |

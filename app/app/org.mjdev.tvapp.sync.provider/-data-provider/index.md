@@ -3,7 +3,7 @@
 # DataProvider
 
 [androidJvm]\
-class [DataProvider](index.md) : [ContentProvider](https://developer.android.com/reference/kotlin/android/content/ContentProvider.html)
+class [DataProvider](index.md) : [ContentProvider](https://developer.android.com/reference/kotlin/android/content/ContentProvider.html), DIAware
 
 ## Constructors
 
@@ -21,8 +21,11 @@ class [DataProvider](index.md) : [ContentProvider](https://developer.android.com
 
 | Name | Summary |
 |---|---|
-| [dao](dao.md) | [androidJvm]<br>@Inject<br>lateinit var [dao](dao.md): [DAO](../../org.mjdev.tvapp.database/-d-a-o/index.md) |
-| [moshi](moshi.md) | [androidJvm]<br>@Inject<br>lateinit var [moshi](moshi.md): Moshi |
+| [dao](dao.md) | [androidJvm]<br>val [dao](dao.md): [DAO](../../org.mjdev.tvapp.database/-d-a-o/index.md) |
+| [di](di.md) | [androidJvm]<br>open override val [di](di.md): DI |
+| [diContext](../../org.mjdev.tvapp.viewmodel/-main-view-model/index.md#-1174426375%2FProperties%2F-912451524) | [androidJvm]<br>open val [diContext](../../org.mjdev.tvapp.viewmodel/-main-view-model/index.md#-1174426375%2FProperties%2F-912451524): DIContext&lt;*&gt; |
+| [diTrigger](../../org.mjdev.tvapp.viewmodel/-main-view-model/index.md#-2073331440%2FProperties%2F-912451524) | [androidJvm]<br>open val [diTrigger](../../org.mjdev.tvapp.viewmodel/-main-view-model/index.md#-2073331440%2FProperties%2F-912451524): DITrigger? |
+| [moshi](moshi.md) | [androidJvm]<br>val [moshi](moshi.md): Moshi |
 
 ## Functions
 

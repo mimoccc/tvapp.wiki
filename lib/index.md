@@ -34,6 +34,7 @@
 | [org.mjdev.tvlib.glide.sources.svg](tvlib/org.mjdev.tvlib.glide.sources.svg/index.md) |
 | [org.mjdev.tvlib.helpers.apps](tvlib/org.mjdev.tvlib.helpers.apps/index.md) |
 | [org.mjdev.tvlib.helpers.brush](tvlib/org.mjdev.tvlib.helpers.brush/index.md) |
+| [org.mjdev.tvlib.helpers.colors](tvlib/org.mjdev.tvlib.helpers.colors/index.md) |
 | [org.mjdev.tvlib.helpers.cursor](tvlib/org.mjdev.tvlib.helpers.cursor/index.md) |
 | [org.mjdev.tvlib.helpers.http](tvlib/org.mjdev.tvlib.helpers.http/index.md) |
 | [org.mjdev.tvlib.helpers.lifecycle](tvlib/org.mjdev.tvlib.helpers.lifecycle/index.md) |
@@ -57,11 +58,11 @@
 | [org.mjdev.tvlib.ui.components.icon](tvlib/org.mjdev.tvlib.ui.components.icon/index.md) |
 | [org.mjdev.tvlib.ui.components.image](tvlib/org.mjdev.tvlib.ui.components.image/index.md) |
 | [org.mjdev.tvlib.ui.components.immersivelist](tvlib/org.mjdev.tvlib.ui.components.immersivelist/index.md) |
+| [org.mjdev.tvlib.ui.components.indicators](tvlib/org.mjdev.tvlib.ui.components.indicators/index.md) |
 | [org.mjdev.tvlib.ui.components.media](tvlib/org.mjdev.tvlib.ui.components.media/index.md) |
 | [org.mjdev.tvlib.ui.components.navigation](tvlib/org.mjdev.tvlib.ui.components.navigation/index.md) |
 | [org.mjdev.tvlib.ui.components.page](tvlib/org.mjdev.tvlib.ui.components.page/index.md) |
 | [org.mjdev.tvlib.ui.components.screen](tvlib/org.mjdev.tvlib.ui.components.screen/index.md) |
-| [org.mjdev.tvlib.ui.components.scroll](tvlib/org.mjdev.tvlib.ui.components.scroll/index.md) |
 | [org.mjdev.tvlib.ui.components.special](tvlib/org.mjdev.tvlib.ui.components.special/index.md) |
 | [org.mjdev.tvlib.ui.components.text](tvlib/org.mjdev.tvlib.ui.components.text/index.md) |
 | [org.mjdev.tvlib.ui.components.tv](tvlib/org.mjdev.tvlib.ui.components.tv/index.md) |

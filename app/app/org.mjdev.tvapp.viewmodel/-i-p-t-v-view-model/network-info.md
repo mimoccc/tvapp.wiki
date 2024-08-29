@@ -3,7 +3,4 @@
 # networkInfo
 
 [androidJvm]\
-
-@Inject
-
-lateinit var [networkInfo](network-info.md): NetworkConnectivityService
+val [networkInfo](network-info.md): NetworkConnectivityService

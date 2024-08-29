@@ -1,5 +1,5 @@
-## Release notes 1.0.0 - May 21, 2024, 11:21:09 PM
+## Release notes 1.0.0 - Aug 29, 2024, 10:29:36 AM
 
-* 21.05.2024
+* 29.08.2024
 
-* [milan jurkulák] : update libs  update libs 
+* [milan jurkulák] : code fixes after library bump 

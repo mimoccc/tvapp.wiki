@@ -6,7 +6,8 @@
 
 | Name | Summary |
 |---|---|
-| [ImmersiveListBackgroundScope](-immersive-list-background-scope/index.md) | [androidJvm]<br>@[Immutable](https://developer.android.com/reference/kotlin/androidx/compose/runtime/Immutable.html)<br>class [ImmersiveListBackgroundScope](-immersive-list-background-scope/index.md) : [BoxScope](https://developer.android.com/reference/kotlin/androidx/compose/foundation/layout/BoxScope.html) |
+| [ImmersiveListBackgroundScope](-immersive-list-background-scope/index.md) | [androidJvm]<br>@[Immutable](https://developer.android.com/reference/kotlin/androidx/compose/runtime/Immutable.html)<br>class [ImmersiveListBackgroundScope](-immersive-list-background-scope/index.md)(boxScope: [BoxScope](https://developer.android.com/reference/kotlin/androidx/compose/foundation/layout/BoxScope.html)) : [BoxScope](https://developer.android.com/reference/kotlin/androidx/compose/foundation/layout/BoxScope.html) |
+| [ImmersiveListDefaults](-immersive-list-defaults/index.md) | [androidJvm]<br>object [ImmersiveListDefaults](-immersive-list-defaults/index.md) |
 | [ImmersiveListScope](-immersive-list-scope/index.md) | [androidJvm]<br>@[Immutable](https://developer.android.com/reference/kotlin/androidx/compose/runtime/Immutable.html)<br>class [ImmersiveListScope](-immersive-list-scope/index.md) |
 
 ## Functions

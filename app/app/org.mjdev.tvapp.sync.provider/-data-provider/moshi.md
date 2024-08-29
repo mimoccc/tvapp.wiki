@@ -3,7 +3,4 @@
 # moshi
 
 [androidJvm]\
-
-@Inject
-
-lateinit var [moshi](moshi.md): Moshi
+val [moshi](moshi.md): Moshi

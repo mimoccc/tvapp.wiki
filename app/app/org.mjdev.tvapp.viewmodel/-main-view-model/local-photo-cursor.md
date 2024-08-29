@@ -3,7 +3,4 @@
 # localPhotoCursor
 
 [androidJvm]\
-
-@Inject
-
-lateinit var [localPhotoCursor](local-photo-cursor.md): PhotoCursor
+val [localPhotoCursor](local-photo-cursor.md): PhotoCursor

@@ -3,7 +3,4 @@
 # dao
 
 [androidJvm]\
-
-@Inject
-
-lateinit var [dao](dao.md): [DAO](../../org.mjdev.tvapp.database/-d-a-o/index.md)
+val [dao](dao.md): [DAO](../../org.mjdev.tvapp.database/-d-a-o/index.md)

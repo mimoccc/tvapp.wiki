@@ -3,13 +3,27 @@
 # Application
 
 [androidJvm]\
-class [Application](index.md) : TvApplication
+class [Application](index.md) : TvApplication, DIAware
 
 ## Constructors
 
 | | |
 |---|---|
 | [Application](-application.md) | [androidJvm]<br>constructor() |
+
+## Types
+
+| Name | Summary |
+|---|---|
+| [Companion](-companion/index.md) | [androidJvm]<br>object [Companion](-companion/index.md) |
+
+## Properties
+
+| Name | Summary |
+|---|---|
+| [di](di.md) | [androidJvm]<br>open override val [di](di.md): DI |
+| [diContext](../../org.mjdev.tvapp.viewmodel/-main-view-model/index.md#-1174426375%2FProperties%2F-912451524) | [androidJvm]<br>open val [diContext](../../org.mjdev.tvapp.viewmodel/-main-view-model/index.md#-1174426375%2FProperties%2F-912451524): DIContext&lt;*&gt; |
+| [diTrigger](../../org.mjdev.tvapp.viewmodel/-main-view-model/index.md#-2073331440%2FProperties%2F-912451524) | [androidJvm]<br>open val [diTrigger](../../org.mjdev.tvapp.viewmodel/-main-view-model/index.md#-2073331440%2FProperties%2F-912451524): DITrigger? |
 
 ## Functions
 

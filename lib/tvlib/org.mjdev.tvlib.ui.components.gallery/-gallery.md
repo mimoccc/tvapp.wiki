@@ -10,7 +10,7 @@ fun [Gallery](-gallery.md)(modifier: [Modifier](https://developer.android.com/re
         saver = contentScaleSaver
     ) {
         mutableStateOf(ContentScale.Crop)
-    }, listState: [TvLazyListState](https://developer.android.com/reference/kotlin/androidx/tv/foundation/lazy/list/TvLazyListState.html) = rememberTvLazyListState(), switchImageScale: () -&gt; [Unit](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html) = {
+    }, listState: [LazyListState](https://developer.android.com/reference/kotlin/androidx/compose/foundation/lazy/LazyListState.html) = rememberLazyListState(), switchImageScale: () -&gt; [Unit](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html) = {
         imageScaleType.value = when (imageScaleType.value) {
             ContentScale.Fit -&gt; ContentScale.Crop
             ContentScale.Crop -&gt; ContentScale.Fit

@@ -3,7 +3,4 @@
 # apiService
 
 [androidJvm]\
-
-@Inject
-
-lateinit var [apiService](api-service.md): [ApiService](../../org.mjdev.tvapp.repository/-api-service/index.md)
+val [apiService](api-service.md): [ApiService](../../org.mjdev.tvapp.repository/-api-service/index.md)

@@ -3,7 +3,4 @@
 # localAudioCursor
 
 [androidJvm]\
-
-@Inject
-
-lateinit var [localAudioCursor](local-audio-cursor.md): AudioCursor
+val [localAudioCursor](local-audio-cursor.md): AudioCursor

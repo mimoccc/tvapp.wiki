@@ -3,7 +3,4 @@
 # localVideoCursor
 
 [androidJvm]\
-
-@Inject
-
-lateinit var [localVideoCursor](local-video-cursor.md): VideoCursor
+val [localVideoCursor](local-video-cursor.md): VideoCursor

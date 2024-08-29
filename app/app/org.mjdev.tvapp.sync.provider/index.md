@@ -6,4 +6,4 @@
 
 | Name | Summary |
 |---|---|
-| [DataProvider](-data-provider/index.md) | [androidJvm]<br>class [DataProvider](-data-provider/index.md) : [ContentProvider](https://developer.android.com/reference/kotlin/android/content/ContentProvider.html) |
+| [DataProvider](-data-provider/index.md) | [androidJvm]<br>class [DataProvider](-data-provider/index.md) : [ContentProvider](https://developer.android.com/reference/kotlin/android/content/ContentProvider.html), DIAware |

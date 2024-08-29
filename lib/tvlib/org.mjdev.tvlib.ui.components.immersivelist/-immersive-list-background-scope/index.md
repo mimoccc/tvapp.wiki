@@ -5,7 +5,13 @@
 [androidJvm]\
 @[Immutable](https://developer.android.com/reference/kotlin/androidx/compose/runtime/Immutable.html)
 
-class [ImmersiveListBackgroundScope](index.md) : [BoxScope](https://developer.android.com/reference/kotlin/androidx/compose/foundation/layout/BoxScope.html)
+class [ImmersiveListBackgroundScope](index.md)(boxScope: [BoxScope](https://developer.android.com/reference/kotlin/androidx/compose/foundation/layout/BoxScope.html)) : [BoxScope](https://developer.android.com/reference/kotlin/androidx/compose/foundation/layout/BoxScope.html)
+
+## Constructors
+
+| | |
+|---|---|
+| [ImmersiveListBackgroundScope](-immersive-list-background-scope.md) | [androidJvm]<br>constructor(boxScope: [BoxScope](https://developer.android.com/reference/kotlin/androidx/compose/foundation/layout/BoxScope.html)) |
 
 ## Functions
 

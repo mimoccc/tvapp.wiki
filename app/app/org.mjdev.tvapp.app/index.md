@@ -6,4 +6,4 @@
 
 | Name | Summary |
 |---|---|
-| [Application](-application/index.md) | [androidJvm]<br>class [Application](-application/index.md) : TvApplication |
+| [Application](-application/index.md) | [androidJvm]<br>class [Application](-application/index.md) : TvApplication, DIAware |

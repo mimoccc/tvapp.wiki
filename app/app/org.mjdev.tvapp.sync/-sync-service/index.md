@@ -3,7 +3,7 @@
 # SyncService
 
 [androidJvm]\
-class [SyncService](index.md) : [Service](https://developer.android.com/reference/kotlin/android/app/Service.html)
+class [SyncService](index.md) : [Service](https://developer.android.com/reference/kotlin/android/app/Service.html), DIAware
 
 ## Constructors
 
@@ -21,8 +21,11 @@ class [SyncService](index.md) : [Service](https://developer.android.com/referenc
 
 | Name | Summary |
 |---|---|
-| [apiService](api-service.md) | [androidJvm]<br>@Inject<br>lateinit var [apiService](api-service.md): [ApiService](../../org.mjdev.tvapp.repository/-api-service/index.md) |
-| [dao](dao.md) | [androidJvm]<br>@Inject<br>lateinit var [dao](dao.md): [DAO](../../org.mjdev.tvapp.database/-d-a-o/index.md) |
+| [apiService](api-service.md) | [androidJvm]<br>val [apiService](api-service.md): [ApiService](../../org.mjdev.tvapp.repository/-api-service/index.md) |
+| [dao](dao.md) | [androidJvm]<br>val [dao](dao.md): [DAO](../../org.mjdev.tvapp.database/-d-a-o/index.md) |
+| [di](di.md) | [androidJvm]<br>open override val [di](di.md): DI |
+| [diContext](../../org.mjdev.tvapp.viewmodel/-main-view-model/index.md#-1174426375%2FProperties%2F-912451524) | [androidJvm]<br>open val [diContext](../../org.mjdev.tvapp.viewmodel/-main-view-model/index.md#-1174426375%2FProperties%2F-912451524): DIContext&lt;*&gt; |
+| [diTrigger](../../org.mjdev.tvapp.viewmodel/-main-view-model/index.md#-2073331440%2FProperties%2F-912451524) | [androidJvm]<br>open val [diTrigger](../../org.mjdev.tvapp.viewmodel/-main-view-model/index.md#-2073331440%2FProperties%2F-912451524): DITrigger? |
 
 ## Functions
 
